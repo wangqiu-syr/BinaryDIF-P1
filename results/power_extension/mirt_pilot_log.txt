@@ -1,0 +1,10 @@
+Pilot report: 1200 replication files in results/power_extension/pilot_runs_mirt (timing and failures only; no rates read)
+          method pilot_cpu_hours full_cpu_hours full_wall_hours_11cores
+           total          42.883         643.25                   58.48
+ irt2pl_purified          42.883         643.25                   58.48
+Lowest share of replications returning a result, by method (X4 criterion .99):
+          method returned_share
+ irt2pl_purified              1
+ irt2pl_passes_na irt2pl_passes_max 
+                0                 5 
+Method 11 (mirt): 58.5 wall hours projected for 300 replications per condition on 11 cores (19.5 h for 100). Protocol section 7, more than 48 h -> 100 replications: run 100.

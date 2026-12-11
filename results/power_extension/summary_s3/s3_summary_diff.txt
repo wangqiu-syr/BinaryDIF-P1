@@ -1,0 +1,24 @@
+S3 summary diff: R/15 at this branch vs main (ea338a8), full run (60 cells, B = 1000, seed as in R/15), 2026-12-08
+identical: aim4_items.csv
+identical: aim4_pooled.csv
+identical: aim4_readme63.csv
+identical: aim4_robust_nF50.csv
+identical: aim5_broca_vs_lr.csv
+identical: broca_diagnostics.csv
+identical: exact_vs_simulated.csv
+identical: fit_failures.csv
+identical: hypotheses.csv
+CHANGED:   hypotheses_verdicts.csv: 1 row(s)
+"E2 [-corrected","corrected-]{+corrected","corrected, a deviation+} (R/13 bug fix; predictions_corrected.csv)","Partly supported","CML (a) TRUE; CML (b) TRUE; CML (c) TRUE; CML (d) TRUE; MH (a) FALSE; MH (b) TRUE; MH (c) TRUE; MH (d) TRUE; M-SP (e) TRUE"
+identical: item_rates.csv
+identical: mh_population.csv
+identical: prediction_correction.csv
+identical: rates.csv
+identical: rates_slope_2pl.csv
+identical: replication_diagnostics.csv
+identical: tree_split.csv
+
+Text files:
+ results/power_extension/summary/summary_log.txt   | 12 ++++++------
+ results/power_extension/summary/summary_report.md |  8 ++++----
+ 2 files changed, 10 insertions(+), 10 deletions(-)

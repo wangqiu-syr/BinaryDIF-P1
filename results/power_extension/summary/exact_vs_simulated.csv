@@ -1,0 +1,181 @@
+"cell","block","n_R","n_F","items","impact","hypothesis","item","quantity","method","exact_registered","exact_corrected","simulated","mcse","diff","z"
+18,"A",150,150,"Rasch",0,"E1","i1","power, CML LRT with clean anchor","cml_oracle",0.7134,0.7134,0.7267,0.0258,0.0133,0.5147
+18,"A",150,150,"Rasch",0,"E1","i10","power, CML LRT with clean anchor","cml_oracle",0.809,0.809,0.8133,0.0225,0.0043,0.1923
+18,"A",150,150,"Rasch",0,"E1","i5","power, CML LRT with clean anchor","cml_oracle",0.8203,0.8203,0.86,0.0201,0.0397,1.9784
+18,"A",150,150,"Rasch",0,"E1","mean i1/i5/i10","power, CML LRT with clean anchor","cml_oracle",0.7809,0.7809,0.8,0.0137,0.0191,1.392
+18,"A",150,150,"Rasch",0,"E1","i1","power, theta known","oracle_theta",0.7636,0.7636,0.77,0.0243,0.0064,0.263
+18,"A",150,150,"Rasch",0,"E1","i10","power, theta known","oracle_theta",0.8566,0.8566,0.86,0.0201,0.0034,0.1694
+18,"A",150,150,"Rasch",0,"E1","i5","power, theta known","oracle_theta",0.8671,0.8671,0.87,0.0194,0.0029,0.1491
+18,"A",150,150,"Rasch",0,"E1","mean i1/i5/i10","power, theta known","oracle_theta",0.8291,0.8291,0.8333,0.0124,0.0042,0.3402
+46,"B",250,50,"Rasch",0,"E1","i1","power, CML LRT with clean anchor","cml_oracle",0.4554,0.4554,0.4467,0.0288,-0.0087,-0.3038
+46,"B",250,50,"Rasch",0,"E1","i10","power, CML LRT with clean anchor","cml_oracle",0.569,0.569,0.5733,0.0286,0.0043,0.1515
+46,"B",250,50,"Rasch",0,"E1","i5","power, CML LRT with clean anchor","cml_oracle",0.5692,0.5692,0.5667,0.0287,-0.0025,-0.0884
+46,"B",250,50,"Rasch",0,"E1","mean i1/i5/i10","power, CML LRT with clean anchor","cml_oracle",0.5312,0.5312,0.5289,0.0173,-0.0023,-0.1333
+46,"B",250,50,"Rasch",0,"E1","i1","power, theta known","oracle_theta",0.475,0.475,0.47,0.0289,-0.005,-0.1732
+46,"B",250,50,"Rasch",0,"E1","i10","power, theta known","oracle_theta",0.6371,0.6371,0.6233,0.028,-0.0138,-0.4913
+46,"B",250,50,"Rasch",0,"E1","i5","power, theta known","oracle_theta",0.6159,0.6159,0.6267,0.028,0.0108,0.3849
+46,"B",250,50,"Rasch",0,"E1","mean i1/i5/i10","power, theta known","oracle_theta",0.576,0.576,0.5733,0.0161,-0.0027,-0.1659
+54,"B",400,100,"Rasch",0,"E1","i1","power, CML LRT with clean anchor","cml_oracle",0.7272,0.7272,0.6967,0.0266,-0.0305,-1.1485
+54,"B",400,100,"Rasch",0,"E1","i10","power, CML LRT with clean anchor","cml_oracle",0.8397,0.8397,0.8267,0.0219,-0.013,-0.5954
+54,"B",400,100,"Rasch",0,"E1","i5","power, CML LRT with clean anchor","cml_oracle",0.8409,0.8409,0.86,0.0201,0.0191,0.9518
+54,"B",400,100,"Rasch",0,"E1","mean i1/i5/i10","power, CML LRT with clean anchor","cml_oracle",0.8026,0.8026,0.7944,0.0137,-0.0082,-0.5965
+54,"B",400,100,"Rasch",0,"E1","i1","power, theta known","oracle_theta",0.7523,0.7523,0.7333,0.0256,-0.019,-0.7416
+54,"B",400,100,"Rasch",0,"E1","i10","power, theta known","oracle_theta",0.8914,0.8914,0.88,0.0188,-0.0114,-0.6066
+54,"B",400,100,"Rasch",0,"E1","i5","power, theta known","oracle_theta",0.8788,0.8788,0.9067,0.0168,0.0279,1.6565
+54,"B",400,100,"Rasch",0,"E1","mean i1/i5/i10","power, theta known","oracle_theta",0.8408,0.8408,0.84,0.0121,-8e-04,-0.0687
+41,"B",150,150,"2PL",0,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0517,0.0054,0.0017,0.3086
+41,"B",150,150,"2PL",0,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0378,0.0067,-0.0122,-1.8266
+41,"B",150,150,"2PL",0,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0656,0.0083,0.0156,1.8779
+41,"B",150,150,"2PL",0,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+41,"B",150,150,"2PL",0,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+41,"B",150,150,"2PL",0,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0467,0.0122,-0.0033,-0.2733
+41,"B",150,150,"2PL",0,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+41,"B",150,150,"2PL",0,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+41,"B",150,150,"2PL",0,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0833,0.016,0.0333,2.0854
+41,"B",150,150,"2PL",0,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+41,"B",150,150,"2PL",0,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0367,0.0109,-0.0133,-1.2267
+41,"B",150,150,"2PL",0,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+41,"B",150,150,"2PL",0,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+41,"B",150,150,"2PL",0,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0367,0.0109,-0.0133,-1.2267
+41,"B",150,150,"2PL",0,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0012,0.017,-0.0012,-0.0717
+41,"B",150,150,"2PL",0,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0147,0.0167,-0.0147,-0.8802
+41,"B",150,150,"2PL",0,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0061,0.0155,-0.0061,-0.3966
+41,"B",150,150,"2PL",0,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0075,0.016,0.0075,0.4677
+41,"B",150,150,"2PL",0,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0087,0.0165,-0.0087,-0.5244
+41,"B",150,150,"2PL",0,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0061,0.0151,-0.0061,-0.4031
+41,"B",150,150,"2PL",0,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.014,0.0147,-0.014,-0.9519
+41,"B",150,150,"2PL",0,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0106,0.0148,0.0106,0.7153
+41,"B",150,150,"2PL",0,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.016,0.0178,0.016,0.9006
+41,"B",150,150,"2PL",0,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0172,0.0173,0.0172,0.9896
+43,"B",150,150,"2PL",0.5,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.0761,0.0761,0.08,0.0066,0.0039,0.5922
+43,"B",150,150,"2PL",0.5,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.0765,0.0765,0.0744,0.0085,-0.0021,-0.2424
+43,"B",150,150,"2PL",0.5,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.0757,0.0757,0.0856,0.0091,0.0098,1.0763
+43,"B",150,150,"2PL",0.5,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+43,"B",150,150,"2PL",0.5,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+43,"B",150,150,"2PL",0.5,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+43,"B",150,150,"2PL",0.5,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.0744,0.0759,0.0867,0.0163,0.0108,0.6617
+43,"B",150,150,"2PL",0.5,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.0731,0.0776,0.05,0.0126,-0.0276,-2.1898
+43,"B",150,150,"2PL",0.5,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.0769,0.0769,0.0867,0.0163,0.0098,0.6003
+43,"B",150,150,"2PL",0.5,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+43,"B",150,150,"2PL",0.5,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.0788,0.0788,0.08,0.0157,0.0012,0.0765
+43,"B",150,150,"2PL",0.5,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+43,"B",150,150,"2PL",0.5,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.0759,0.0744,0.0833,0.016,0.0089,0.5589
+43,"B",150,150,"2PL",0.5,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.0776,0.0731,0.0933,0.0168,0.0202,1.2027
+43,"B",150,150,"2PL",0.5,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0.0029,-0.0042,0.0142,0.0161,0.0184,1.1447
+43,"B",150,150,"2PL",0.5,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0.0042,-0.0029,-0.0366,0.0171,-0.0337,-1.9717
+43,"B",150,150,"2PL",0.5,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",-0.132,0.1308,0.1747,0.0164,0.0439,2.6685
+43,"B",150,150,"2PL",0.5,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0.1437,-0.1413,-0.1385,0.0152,0.0028,0.1846
+43,"B",150,150,"2PL",0.5,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",-0.1302,0.1302,0.1158,0.0158,-0.0144,-0.9125
+43,"B",150,150,"2PL",0.5,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0.0031,-0.0031,-0.0152,0.016,-0.0121,-0.7542
+43,"B",150,150,"2PL",0.5,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0.1356,-0.1356,-0.1164,0.016,0.0192,1.2054
+43,"B",150,150,"2PL",0.5,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0.0031,-0.0031,-0.0154,0.0161,-0.0123,-0.764
+43,"B",150,150,"2PL",0.5,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",-0.1308,0.132,0.1317,0.0177,-3e-04,-0.018
+43,"B",150,150,"2PL",0.5,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0.1413,-0.1437,-0.1857,0.0183,-0.042,-2.2943
+49,"B",250,50,"2PL",0,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0522,0.0053,0.0022,0.4197
+49,"B",250,50,"2PL",0,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0467,0.0072,-0.0033,-0.4615
+49,"B",250,50,"2PL",0,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0578,0.0079,0.0078,0.9787
+49,"B",250,50,"2PL",0,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+49,"B",250,50,"2PL",0,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+49,"B",250,50,"2PL",0,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0667,0.0144,0.0167,1.1553
+49,"B",250,50,"2PL",0,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+49,"B",250,50,"2PL",0,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+49,"B",250,50,"2PL",0,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+49,"B",250,50,"2PL",0,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0056,0.0235,0.0056,0.2397
+49,"B",250,50,"2PL",0,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.016,0.0236,0.016,0.6772
+49,"B",250,50,"2PL",0,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0184,0.0232,0.0184,0.7942
+49,"B",250,50,"2PL",0,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0058,0.023,0.0058,0.2515
+49,"B",250,50,"2PL",0,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0168,0.0208,-0.0168,-0.8079
+49,"B",250,50,"2PL",0,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0065,0.0203,0.0065,0.3209
+49,"B",250,50,"2PL",0,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0285,0.0205,0.0285,1.3916
+49,"B",250,50,"2PL",0,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0312,0.0209,-0.0312,-1.4954
+49,"B",250,50,"2PL",0,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0116,0.0218,-0.0116,-0.5307
+49,"B",250,50,"2PL",0,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0264,0.0238,-0.0264,-1.1088
+51,"B",250,50,"2PL",0.5,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.0643,0.0643,0.0633,0.0061,-0.001,-0.1595
+51,"B",250,50,"2PL",0.5,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.0645,0.0645,0.0489,0.0068,-0.0156,-2.2891
+51,"B",250,50,"2PL",0.5,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.0641,0.0641,0.0778,0.0093,0.0137,1.4724
+51,"B",250,50,"2PL",0.5,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+51,"B",250,50,"2PL",0.5,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+51,"B",250,50,"2PL",0.5,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+51,"B",250,50,"2PL",0.5,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.0628,0.0648,0.06,0.0137,-0.0048,-0.3495
+51,"B",250,50,"2PL",0.5,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.0618,0.0661,0.06,0.0137,-0.0061,-0.4441
+51,"B",250,50,"2PL",0.5,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.0647,0.0647,0.0867,0.0163,0.022,1.3501
+51,"B",250,50,"2PL",0.5,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+51,"B",250,50,"2PL",0.5,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.0656,0.0656,0.0367,0.0109,-0.0289,-2.662
+51,"B",250,50,"2PL",0.5,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+51,"B",250,50,"2PL",0.5,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.0648,0.0628,0.0867,0.0163,0.0239,1.4669
+51,"B",250,50,"2PL",0.5,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.0661,0.0618,0.05,0.0126,-0.0118,-0.9362
+51,"B",250,50,"2PL",0.5,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0.003,-0.004,-0.032,0.0214,-0.028,-1.3069
+51,"B",250,50,"2PL",0.5,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0.004,-0.003,-0.0104,0.0245,-0.0074,-0.3022
+51,"B",250,50,"2PL",0.5,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",-0.1313,0.1316,0.1687,0.0212,0.0371,1.7545
+51,"B",250,50,"2PL",0.5,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0.1431,-0.1419,-0.1586,0.02,-0.0167,-0.8378
+51,"B",250,50,"2PL",0.5,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",-0.1302,0.1302,0.1382,0.0225,0.008,0.355
+51,"B",250,50,"2PL",0.5,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0.003,-0.003,-0.0329,0.0217,-0.0299,-1.3787
+51,"B",250,50,"2PL",0.5,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0.1355,-0.1355,-0.1494,0.0202,-0.0139,-0.6881
+51,"B",250,50,"2PL",0.5,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0.003,-0.003,-0.0023,0.0214,7e-04,0.0315
+51,"B",250,50,"2PL",0.5,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",-0.1316,0.1313,0.1277,0.0246,-0.0036,-0.1449
+51,"B",250,50,"2PL",0.5,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0.1419,-0.1431,-0.1583,0.0249,-0.0152,-0.6101
+57,"B",400,100,"2PL",0,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0494,0.0054,-6e-04,-0.1037
+57,"B",400,100,"2PL",0,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0378,0.0067,-0.0122,-1.8266
+57,"B",400,100,"2PL",0,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0611,0.0081,0.0111,1.3724
+57,"B",400,100,"2PL",0,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.03,0.0099,-0.02,-2.0273
+57,"B",400,100,"2PL",0,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0467,0.0122,-0.0033,-0.2733
+57,"B",400,100,"2PL",0,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+57,"B",400,100,"2PL",0,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+57,"B",400,100,"2PL",0,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0233,0.0087,-0.0267,-3.0545
+57,"B",400,100,"2PL",0,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0533,0.013,0.0033,0.2565
+57,"B",400,100,"2PL",0,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+57,"B",400,100,"2PL",0,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.05,0.0126,0,0
+57,"B",400,100,"2PL",0,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.03,0.0099,-0.02,-2.0273
+57,"B",400,100,"2PL",0,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0667,0.0144,0.0167,1.1553
+57,"B",400,100,"2PL",0,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+57,"B",400,100,"2PL",0,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0251,0.0162,0.0251,1.5452
+57,"B",400,100,"2PL",0,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-5e-04,0.0156,-5e-04,-0.029
+57,"B",400,100,"2PL",0,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0188,0.0172,-0.0188,-1.0877
+57,"B",400,100,"2PL",0,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0287,0.0154,0.0287,1.8648
+57,"B",400,100,"2PL",0,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0155,0.0151,-0.0155,-1.0256
+57,"B",400,100,"2PL",0,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0215,0.0148,-0.0215,-1.4543
+57,"B",400,100,"2PL",0,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0114,0.014,0.0114,0.8108
+57,"B",400,100,"2PL",0,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0039,0.0146,-0.0039,-0.2661
+57,"B",400,100,"2PL",0,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",0,0,0.0139,0.0162,0.0139,0.8562
+57,"B",400,100,"2PL",0,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0,0,-0.0077,0.0164,-0.0077,-0.4721
+59,"B",400,100,"2PL",0.5,"E2","slope group: extreme","Type I, CML LRT with all other items as anchor","cml_oracle",0.0777,0.0777,0.0878,0.0072,0.0101,1.4069
+59,"B",400,100,"2PL",0.5,"E2","slope group: high","Type I, CML LRT with all other items as anchor","cml_oracle",0.0781,0.0781,0.0644,0.0084,-0.0136,-1.6242
+59,"B",400,100,"2PL",0.5,"E2","slope group: low","Type I, CML LRT with all other items as anchor","cml_oracle",0.0773,0.0773,0.1111,0.0105,0.0338,3.2294
+59,"B",400,100,"2PL",0.5,"E2","slope group: mid","Type I, CML LRT with all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+59,"B",400,100,"2PL",0.5,"E2","i1","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0367,0.0109,-0.0133,-1.2267
+59,"B",400,100,"2PL",0.5,"E2","i10","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0567,0.0134,0.0067,0.4986
+59,"B",400,100,"2PL",0.5,"E2","i2","Type I, CML LRT, all other items as anchor","cml_oracle",0.0749,0.0784,0.1067,0.0179,0.0283,1.5834
+59,"B",400,100,"2PL",0.5,"E2","i3","Type I, CML LRT, all other items as anchor","cml_oracle",0.0729,0.081,0.0833,0.016,0.0023,0.146
+59,"B",400,100,"2PL",0.5,"E2","i4","Type I, CML LRT, all other items as anchor","cml_oracle",0.0785,0.0785,0.1167,0.0186,0.0382,2.0558
+59,"B",400,100,"2PL",0.5,"E2","i5","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+59,"B",400,100,"2PL",0.5,"E2","i6","Type I, CML LRT, all other items as anchor","cml_oracle",0.0803,0.0803,0.0467,0.0122,-0.0336,-2.7573
+59,"B",400,100,"2PL",0.5,"E2","i7","Type I, CML LRT, all other items as anchor","cml_oracle",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+59,"B",400,100,"2PL",0.5,"E2","i8","Type I, CML LRT, all other items as anchor","cml_oracle",0.0784,0.0749,0.11,0.0181,0.0351,1.9398
+59,"B",400,100,"2PL",0.5,"E2","i9","Type I, CML LRT, all other items as anchor","cml_oracle",0.081,0.0729,0.0633,0.0141,-0.0096,-0.6792
+59,"B",400,100,"2PL",0.5,"E2","i1","artificial DIF (mean estimate, logits)","cml_oracle",0.003,-0.0041,1e-04,0.0154,0.0042,0.2746
+59,"B",400,100,"2PL",0.5,"E2","i10","artificial DIF (mean estimate, logits)","cml_oracle",0.0041,-0.003,-0.0487,0.0179,-0.0457,-2.5495
+59,"B",400,100,"2PL",0.5,"E2","i2","artificial DIF (mean estimate, logits)","cml_oracle",-0.1314,0.1315,0.1404,0.0168,0.0089,0.5302
+59,"B",400,100,"2PL",0.5,"E2","i3","artificial DIF (mean estimate, logits)","cml_oracle",0.1432,-0.1418,-0.1587,0.0162,-0.0169,-1.0434
+59,"B",400,100,"2PL",0.5,"E2","i4","artificial DIF (mean estimate, logits)","cml_oracle",-0.1302,0.1302,0.1536,0.0167,0.0234,1.4038
+59,"B",400,100,"2PL",0.5,"E2","i5","artificial DIF (mean estimate, logits)","cml_oracle",0.0031,-0.0031,-0.0379,0.0156,-0.0348,-2.2335
+59,"B",400,100,"2PL",0.5,"E2","i6","artificial DIF (mean estimate, logits)","cml_oracle",0.1355,-0.1355,-0.1168,0.0145,0.0187,1.2922
+59,"B",400,100,"2PL",0.5,"E2","i7","artificial DIF (mean estimate, logits)","cml_oracle",0.0031,-0.0031,-0.0015,0.0151,0.0016,0.1086
+59,"B",400,100,"2PL",0.5,"E2","i8","artificial DIF (mean estimate, logits)","cml_oracle",-0.1315,0.1314,0.1524,0.0176,0.021,1.1932
+59,"B",400,100,"2PL",0.5,"E2","i9","artificial DIF (mean estimate, logits)","cml_oracle",0.1418,-0.1432,-0.1734,0.0186,-0.0302,-1.6248
+37,"A",150,150,"Rasch",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+38,"A",150,150,"Rasch",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0467,0.0122,-0.0033,-0.2733
+41,"B",150,150,"2PL",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0467,0.0122,-0.0033,-0.2733
+43,"B",150,150,"2PL",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.0919,0.0919,0.09,0.0166,-0.0019,-0.1148
+45,"B",250,50,"Rasch",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0333,0.0104,-0.0167,-1.6055
+47,"B",250,50,"Rasch",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0433,0.0118,-0.0067,-0.5662
+49,"B",250,50,"2PL",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+51,"B",250,50,"2PL",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.0717,0.0717,0.0667,0.0144,-0.005,-0.3489
+53,"B",400,100,"Rasch",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.04,0.0113,-0.01,-0.8824
+55,"B",400,100,"Rasch",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0633,0.0141,0.0133,0.9466
+57,"B",400,100,"2PL",0,"E3","global","rejection rate of the global CML LR test","tree_split",0.05,0.05,0.0367,0.0109,-0.0133,-1.2267
+59,"B",400,100,"2PL",0.5,"E3","global","rejection rate of the global CML LR test","tree_split",0.0947,0.0947,0.11,0.0181,0.0153,0.8455

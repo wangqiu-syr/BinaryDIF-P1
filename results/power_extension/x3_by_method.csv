@@ -1,0 +1,11 @@
+"method","rows","stat_ok","p_ok","missing_new"
+"anchortest",8000,8000,8000,0
+"bundle",800,800,800,0
+"cml_oracle",8000,8000,8000,0
+"cml_purified",8000,8000,8000,0
+"cml_robust3",8000,8000,8000,0
+"cml_robust5",8000,8000,8000,0
+"mh_purified",8000,8000,8000,0
+"mimic2011",8000,8000,8000,0
+"mimic_msp",8000,8000,8000,0
+"oracle_theta",8000,8000,8000,0

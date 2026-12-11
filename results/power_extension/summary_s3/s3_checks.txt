@@ -1,0 +1,50 @@
+R/20_s3_checks.R (P1 S3, 2026-12-08)
+
+1. E2 rules (c) and (d), purified CML LRT and purified MH (2PL, no DIF)
+  cml_purified (c) as run, six extreme-slope items, mu 0: 0.0444, 0.0500, 0.0450 -> all in [.035, .065]: TRUE
+  cml_purified (c) alternative, all ten items, mu 0:      0.0440, 0.0487, 0.0427 -> all in [.035, .065]: TRUE
+  cml_purified (d) at mu 0.5 (as run): 400+100 0.0839 vs 250+50 0.0589 -> exceeds: TRUE
+  cml_purified (d) at mu 0.0 (alternative): 400+100 0.0450 vs 250+50 0.0500 -> exceeds: FALSE
+  mh_purified (c) as run, six extreme-slope items, mu 0: 0.0394, 0.0472, 0.0444 -> all in [.035, .065]: TRUE
+  mh_purified (c) alternative, all ten items, mu 0:      0.0413, 0.0467, 0.0427 -> all in [.035, .065]: TRUE
+  mh_purified (d) at mu 0.5 (as run): 400+100 0.0556 vs 250+50 0.0467 -> exceeds: TRUE
+  mh_purified (d) at mu 0.0 (alternative): 400+100 0.0444 vs 250+50 0.0472 -> exceeds: FALSE
+
+2. Method 11, item tests with the LR cut to 0 (LR = max(0, raw LR); stat 0, p = 1)
+  cloud run, reps 1-300: 122 of 180000 item tests (se missing, stat present; stat == 0 in all: TRUE)
+  cloud run, reps 1-100: 43 of 60000 item tests
+  A' rerun, reps 1-100: raw LR < 0 in 43, raw LR < -0.01 in 1, of 60000 item tests; stat == 0 in all with raw LR < 0: TRUE
+  the A' rerun's raw LR < 0 rows are the cloud run's cut rows in reps 1-100: TRUE
+  laptop run (primary), reps 1-100: 47 of 60000 item tests (se missing, stat present)
+
+3. E2 slope groups, CML LRT with all other items as anchor: simulated minus exact (6 cells: 3 sizes x 2 impacts)
+  low     above exact in 6 of 6 cells; z: +1.9 +1.0 +1.4 +1.1 +1.5 +3.2
+  high    above exact in 0 of 6 cells; z: -1.8 -0.5 -1.8 -0.2 -2.3 -1.6
+  mid     above exact in 0 of 6 cells; z: +0.0 -0.6 -2.0 +0.0 -0.9 -0.6
+  extreme above exact in 4 of 6 cells; z: +0.3 +0.4 -0.1 +0.6 -0.2 +1.4
+  all comparisons: 180; |z| > 2: 14; |z| > 2.58: 5
+
+4. Type I by slope group above .14 (2PL, no DIF; methods in Figures 2 and 2a)
+  lr_purified 150 + 150 mu 0.5 mid: 0.1633
+  lr_purified 150 + 150 mu 0.5 high: 0.1889
+  lr_purified 150 + 150 mu 0.5 extreme: 0.1444
+  broca 150 + 150 mu 0.5 mid: 0.1733
+  broca 150 + 150 mu 0.5 high: 0.1922
+  broca 150 + 150 mu 0.5 extreme: 0.1483
+  lr_purified 400 + 100 mu 0.5 mid: 0.1533
+  lr_purified 400 + 100 mu 0.5 high: 0.2089
+  lr_purified 400 + 100 mu 0.5 extreme: 0.1572
+  broca 400 + 100 mu 0.5 mid: 0.1567
+  broca 400 + 100 mu 0.5 high: 0.2244
+  broca 400 + 100 mu 0.5 extreme: 0.1650
+  error bars (±2 MCSE) crossing .14 with the point below it: 2
+
+5. Rasch items, one-way DIF of 0.8: power at mu = 0.5 and clean-item Type I at mu = 0 (all six sizes)
+  cml_oracle       power mu 0.5: 0.357-0.959; clean-item Type I mu 0: 0.049-0.057
+  cml_purified     power mu 0.5: 0.266-0.921; clean-item Type I mu 0: 0.057-0.085
+  mh_purified      power mu 0.5: 0.231-0.909; clean-item Type I mu 0: 0.055-0.083
+  mimic_msp        power mu 0.5: 0.237-0.904; clean-item Type I mu 0: 0.059-0.088
+  irt2pl_purified  power mu 0.5: 0.230-0.927; clean-item Type I mu 0: 0.067-0.107
+  tree_gated       power mu 0.5: 0.139-0.933; clean-item Type I mu 0: 0.042-0.095
+  lr_purified      power mu 0.5: 0.163-0.472; clean-item Type I mu 0: 0.051-0.066
+  broca            power mu 0.5: 0.171-0.474; clean-item Type I mu 0: 0.054-0.067

@@ -1,0 +1,103 @@
+"hypothesis","items","mu","dif","n_R","n_F","item","quantity","value_registered","value_corrected","delta_registered","delta_corrected","mirror_item","mirror_value_registered","mirror_delta_registered_negated"
+"E1","Rasch",0,0.8,150,150,"i1","power, CML LRT with clean anchor",0.7134,0.7134,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,150,150,"i1","power, theta known",0.7636,0.7636,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,150,150,"i5","power, CML LRT with clean anchor",0.8203,0.8203,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,150,150,"i5","power, theta known",0.8671,0.8671,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,150,150,"i10","power, CML LRT with clean anchor",0.809,0.809,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,150,150,"i10","power, theta known",0.8566,0.8566,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i1","power, CML LRT with clean anchor",0.4554,0.4554,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i1","power, theta known",0.475,0.475,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i5","power, CML LRT with clean anchor",0.5692,0.5692,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i5","power, theta known",0.6159,0.6159,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i10","power, CML LRT with clean anchor",0.569,0.569,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,250,50,"i10","power, theta known",0.6371,0.6371,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i1","power, CML LRT with clean anchor",0.7272,0.7272,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i1","power, theta known",0.7523,0.7523,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i5","power, CML LRT with clean anchor",0.8409,0.8409,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i5","power, theta known",0.8788,0.8788,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i10","power, CML LRT with clean anchor",0.8397,0.8397,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,400,100,"i10","power, theta known",0.8914,0.8914,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i1","power, CML LRT with clean anchor",0.4685,0.4685,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i1","power, theta known",0.5144,0.5144,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i5","power, CML LRT with clean anchor",0.573,0.573,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i5","power, theta known",0.6294,0.6294,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i10","power, CML LRT with clean anchor",0.5607,0.5607,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,83.33,83.33,"i10","power, theta known",0.616,0.616,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i1","power, CML LRT with clean anchor",0.7409,0.7409,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i1","power, theta known",0.7898,0.7898,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i5","power, CML LRT with clean anchor",0.844,0.844,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i5","power, theta known",0.8876,0.8876,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i10","power, CML LRT with clean anchor",0.8333,0.8333,0.8,0.8,NA,NA,NA
+"E1","Rasch",0,0.8,160,160,"i10","power, theta known",0.8779,0.8779,0.8,0.8,NA,NA,NA
+"E2","2PL",0,0,150,150,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i2","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i3","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i4","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i6","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i8","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i9","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,150,150,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i2","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i3","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i4","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i6","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i8","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i9","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,250,50,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i2","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i3","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i4","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i6","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i8","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i9","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0,0,400,100,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0,0,NA,NA,NA
+"E2","2PL",0.5,0,150,150,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0029,-0.0042,"i10",0.05,-0.0042
+"E2","2PL",0.5,0,150,150,"i2","Type I, CML LRT, all other items as anchor",0.0744,0.0759,-0.132,0.1308,"i8",0.0759,0.1308
+"E2","2PL",0.5,0,150,150,"i3","Type I, CML LRT, all other items as anchor",0.0731,0.0776,0.1437,-0.1413,"i9",0.0776,-0.1413
+"E2","2PL",0.5,0,150,150,"i4","Type I, CML LRT, all other items as anchor",0.0769,0.0769,-0.1302,0.1302,"i4",0.0769,0.1302
+"E2","2PL",0.5,0,150,150,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0031,-0.0031,"i5",0.05,-0.0031
+"E2","2PL",0.5,0,150,150,"i6","Type I, CML LRT, all other items as anchor",0.0788,0.0788,0.1356,-0.1356,"i6",0.0788,-0.1356
+"E2","2PL",0.5,0,150,150,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0031,-0.0031,"i7",0.05,-0.0031
+"E2","2PL",0.5,0,150,150,"i8","Type I, CML LRT, all other items as anchor",0.0759,0.0744,-0.1308,0.132,"i2",0.0744,0.132
+"E2","2PL",0.5,0,150,150,"i9","Type I, CML LRT, all other items as anchor",0.0776,0.0731,0.1413,-0.1437,"i3",0.0731,-0.1437
+"E2","2PL",0.5,0,150,150,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0042,-0.0029,"i1",0.05,-0.0029
+"E2","2PL",0.5,0,250,50,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0.003,-0.004,"i10",0.05,-0.004
+"E2","2PL",0.5,0,250,50,"i2","Type I, CML LRT, all other items as anchor",0.0628,0.0648,-0.1313,0.1316,"i8",0.0648,0.1316
+"E2","2PL",0.5,0,250,50,"i3","Type I, CML LRT, all other items as anchor",0.0618,0.0661,0.1431,-0.1419,"i9",0.0661,-0.1419
+"E2","2PL",0.5,0,250,50,"i4","Type I, CML LRT, all other items as anchor",0.0647,0.0647,-0.1302,0.1302,"i4",0.0647,0.1302
+"E2","2PL",0.5,0,250,50,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0.003,-0.003,"i5",0.05,-0.003
+"E2","2PL",0.5,0,250,50,"i6","Type I, CML LRT, all other items as anchor",0.0656,0.0656,0.1355,-0.1355,"i6",0.0656,-0.1355
+"E2","2PL",0.5,0,250,50,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0.003,-0.003,"i7",0.05,-0.003
+"E2","2PL",0.5,0,250,50,"i8","Type I, CML LRT, all other items as anchor",0.0648,0.0628,-0.1316,0.1313,"i2",0.0628,0.1313
+"E2","2PL",0.5,0,250,50,"i9","Type I, CML LRT, all other items as anchor",0.0661,0.0618,0.1419,-0.1431,"i3",0.0618,-0.1431
+"E2","2PL",0.5,0,250,50,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0.004,-0.003,"i1",0.05,-0.003
+"E2","2PL",0.5,0,400,100,"i1","Type I, CML LRT, all other items as anchor",0.05,0.05,0.003,-0.0041,"i10",0.05,-0.0041
+"E2","2PL",0.5,0,400,100,"i2","Type I, CML LRT, all other items as anchor",0.0749,0.0784,-0.1314,0.1315,"i8",0.0784,0.1315
+"E2","2PL",0.5,0,400,100,"i3","Type I, CML LRT, all other items as anchor",0.0729,0.081,0.1432,-0.1418,"i9",0.081,-0.1418
+"E2","2PL",0.5,0,400,100,"i4","Type I, CML LRT, all other items as anchor",0.0785,0.0785,-0.1302,0.1302,"i4",0.0785,0.1302
+"E2","2PL",0.5,0,400,100,"i5","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0031,-0.0031,"i5",0.05,-0.0031
+"E2","2PL",0.5,0,400,100,"i6","Type I, CML LRT, all other items as anchor",0.0803,0.0803,0.1355,-0.1355,"i6",0.0803,-0.1355
+"E2","2PL",0.5,0,400,100,"i7","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0031,-0.0031,"i7",0.05,-0.0031
+"E2","2PL",0.5,0,400,100,"i8","Type I, CML LRT, all other items as anchor",0.0784,0.0749,-0.1315,0.1314,"i2",0.0749,0.1314
+"E2","2PL",0.5,0,400,100,"i9","Type I, CML LRT, all other items as anchor",0.081,0.0729,0.1418,-0.1432,"i3",0.0729,-0.1432
+"E2","2PL",0.5,0,400,100,"i10","Type I, CML LRT, all other items as anchor",0.05,0.05,0.0041,-0.003,"i1",0.05,-0.003
+"E3","2PL",0,0,150,150,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","2PL",0,0,250,50,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","2PL",0,0,400,100,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","2PL",0.5,0,150,150,"global (df 9)","rejection rate of the global CML LR test",0.0919,0.0919,NA,NA,NA,NA,NA
+"E3","2PL",0.5,0,250,50,"global (df 9)","rejection rate of the global CML LR test",0.0717,0.0717,NA,NA,NA,NA,NA
+"E3","2PL",0.5,0,400,100,"global (df 9)","rejection rate of the global CML LR test",0.0947,0.0947,NA,NA,NA,NA,NA
+"E3","Rasch",0,0,150,150,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","Rasch",0,0,250,50,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","Rasch",0,0,400,100,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","Rasch",0.5,0,150,150,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","Rasch",0.5,0,250,50,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA
+"E3","Rasch",0.5,0,400,100,"global (df 9)","rejection rate of the global CML LR test",0.05,0.05,NA,NA,NA,NA,NA

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this report or its code, please cite it as below."
+type: software
+title: "Power analysis for DIF detection with binary items"
+# DRAFT: version, date-released, doi and repository-code to be set at the first release.
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/wangqiu-syr/BinaryDIF-P1"
+identifiers:
+  - type: url
+    value: "https://osf.io/35nvh/"
+    description: "OSF registration of the simulation protocol and predictions (2026-11-21)"
+abstract: >-
+  A simulation registered on OSF (60 conditions, 300 replications each) of item-level differential
+  item functioning (DIF) tests for binary items with unequal groups, unequal discrimination and
+  impact. An exact power analysis, computed before any data were generated, predicted the simulated
+  power; unequal slopes with impact create artificial DIF in Rasch-based tests; methods that match on
+  the rest score are biased under impact.
+keywords:
+  - differential item functioning
+  - power analysis
+  - simulation study
+  - unequal discrimination
+  - Mantel-Haenszel
+  - logistic regression
+  - MIMIC
+  - Rasch tree
+authors:
+  - family-names: Wang
+    given-names: Qiu
+    affiliation: Syracuse University
+    orcid: "https://orcid.org/0000-0003-1635-8050"
+references:
+  - type: software
+    title: "A wider window, the same wall: Two decades of item-level DIF tests for binary items"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+    year: 2026
+    doi: "10.5281/zenodo.24447164"
+    notes: "P0; source of results/power_study/rates.csv and of the frozen P0 code"

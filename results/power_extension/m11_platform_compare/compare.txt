@@ -1,0 +1,14 @@
+Method 11, laptop (primary) vs cloud, replications 1-100 of 60 cells (60,000 item tests)
+Generated 2026-12-06 19:17 UTC by R/17_m11_platform_compare.R; values compared at the stored rounding.
+
+Test decisions (two-sided p < .05) identical: 60000 of 60000
+Sign of the statistic identical:            59990 of 60000
+stat identical: 59045; p identical: 59204; est identical: 54167; se identical: 53308
+Largest |stat difference|: 0.0888; largest |p difference|: 0.0708
+Rows where est differs: median |est| laptop 0.337 vs all rows 0.273; median se laptop 0.384 vs all rows 0.322
+
+Estimate breakdown, est = (d_F - d_R) / a (consensus 2.5):
+  laptop: |est| > 5 in 35 rows; se missing with a statistic present (LR cut to 0) in 47 rows; stat missing in 0 rows
+  cloud:  |est| > 5 in 35 rows; se missing with a statistic present (LR cut to 0) in 43 rows; stat missing in 0 rows
+
+Per cell: by_cell.csv.

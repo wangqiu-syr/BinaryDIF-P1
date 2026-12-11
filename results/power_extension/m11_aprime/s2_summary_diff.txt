@@ -1,0 +1,22 @@
+R/19_s2_summary_diff.R: old = main 4a062f2 results/power_extension/summary, new = results/power_extension/summary (new)
+
+aim4_items.csv: 7380 rows; outside method 11 (6780 rows) identical; method 11 (600 rows): n 43, mean_est 600, bias 600, emp_se 599, bias_mcse 594, emp_se_mcse 588, rmse 600, rmse_mcse 595, mean_model_se 598, coverage 326, coverage_mcse 326
+aim4_pooled.csv: 1670 rows; outside method 11 (1532 rows) identical; method 11 (138 rows): estimates 31, bias 137, bias_mcse 135, rmse 138, rmse_mcse 137, coverage 126, coverage_mcse 119, mean_emp_se 138, mean_model_se 138
+aim4_readme63.csv: 24 rows; outside method 11 (24 rows) identical
+aim5_broca_vs_lr.csv: 144 rows; outside method 11 (144 rows) identical
+broca_diagnostics.csv: 60 rows; outside method 11 (60 rows) identical
+exact_vs_simulated.csv: 180 rows; outside method 11 (180 rows) identical
+fit_failures.csv: 852 rows; outside method 11 (792 rows) identical; method 11 (60 rows): unchanged
+hypotheses.csv: 97 rows; outside method 11 (97 rows) identical
+hypotheses_verdicts.csv: 4 rows; outside method 11 (4 rows) identical
+item_rates.csv: 7920 rows; outside method 11 (7320 rows) identical; method 11 (600 rows): unchanged
+mh_population.csv: 66 rows; outside method 11 (66 rows) identical
+prediction_correction.csv: 102 rows; outside method 11 (102 rows) identical
+rates.csv: 852 rows; outside method 11 (792 rows) identical; method 11 (60 rows): type1_one_sided 2, type1_one_sided_mcse 1
+rates_slope_2pl.csv: 672 rows; outside method 11 (624 rows) identical; method 11 (48 rows): unchanged
+replication_diagnostics.csv: 60 rows; outside method 11 (60 rows) identical
+tree_split.csv: 60 rows; outside method 11 (60 rows) identical
+summary_log.txt: old lines 2-18 (verdicts and checks; line 1 has the run time) identical in new; new adds 17 lines
+
+Files only in new: aim4_robust_nF50.csv
+All rows outside method 11 identical: YES

@@ -1,0 +1,51 @@
+S1 reconciliation checks (2026-12-06; branch claude/p1-reconcile; R 4.3.3, base R, apt r-base-core)
+
+1. R/15 rerun after the merges, with the method 11 duplicate guard (commit "R/15: method 11
+   duplicate guard"). The guard passed: no duplicated (cell, rep, method, item) rows in
+   replications.rds (2,094,000 rows), and method 11 has reps 1-100 in each of the 60 cells
+   (60,000 rows). Command: Rscript R/15_extension_summary.R (default out_dir, all cells, B = 1000).
+   Outputs compared by MD5 with main (88b4e72):
+     identical  results/power_extension/summary/aim4_items.csv
+     identical  results/power_extension/summary/aim4_pooled.csv
+     identical  results/power_extension/summary/aim4_readme63.csv
+     identical  results/power_extension/summary/aim5_broca_vs_lr.csv
+     identical  results/power_extension/summary/broca_diagnostics.csv
+     identical  results/power_extension/summary/exact_vs_simulated.csv
+     identical  results/power_extension/summary/fit_failures.csv
+     identical  results/power_extension/summary/hypotheses.csv
+     identical  results/power_extension/summary/hypotheses_verdicts.csv
+     identical  results/power_extension/summary/item_rates.csv
+     identical  results/power_extension/summary/mh_population.csv
+     identical  results/power_extension/summary/prediction_correction.csv
+     identical  results/power_extension/summary/rates.csv
+     identical  results/power_extension/summary/rates_slope_2pl.csv
+     identical  results/power_extension/summary/replication_diagnostics.csv
+     differs    results/power_extension/summary/summary_log.txt
+     differs    results/power_extension/summary/summary_report.md
+     differs    results/power_extension/summary/summary_sessionInfo.txt
+     identical  results/power_extension/summary/tree_split.csv
+   The three files that differ hold only the run time, the generation timestamp and the locale
+   line of sessionInfo. Every CSV, including hypotheses_verdicts.csv, is byte-identical, so the
+   verdicts and every row (method 11 and all others) are unchanged. The rerun outputs were not
+   committed; main's files stay.
+
+2. MH population values: main's mh_population() (a3ff3a2) vs R3's R/15 section (8636656, on
+   claude/zen-johnson-mwtpel). Averaged over the slope groups at impact 0.5, main's item-level
+   values give, for 150+150 / 250+50 / 400+100:
+     high slope (i3 i6 i9): delta -0.0755 / -0.0757 / -0.0757, Type I .0566 / .0537 / .0572
+     low slope  (i2 i4 i8): delta +0.0579 / +0.0580 / +0.0580, Type I .0551 / .0528 / .0555
+   R3's file gives the same values to 4 decimals (high: -0.0755 / -0.0758 / -0.0757 at delta,
+   a 1e-4 rounding difference at 250+50; Type I identical). One version kept: main's a3ff3a2.
+   R3's extra columns (simulated MH vs population z) are not ported.
+
+3. Laptop vs cloud, method 11, reps 1-100: R/17_m11_platform_compare.R, compare.txt and
+   by_cell.csv in this folder. Reproduces consensus section 2.2 (60,000 of 60,000 decisions;
+   stat 59,045, p 59,204, est 54,167 identical at stored rounding). The statistic's sign differs
+   in 10 rows, all with LR at or near 0 (|stat| <= 0.089, p >= .93); no one-sided decision at
+   z = 1.645 differs.
+
+4. Guard precision for S2 (consensus section 7): the cloud checkpoint files
+   (results/power_extension/m11_checkpoint/part_*.rds, unpacked by R/16_method11.R restore)
+   hold unrounded doubles (e.g. stat 2.64961948146366, p 0.0080582473166265645), so S2 can
+   guard at full precision. replications_m11.rds is rounded (stat 4 dp, p 4 sig. digits, est
+   and se 5 dp).

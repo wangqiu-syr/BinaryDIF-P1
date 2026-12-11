@@ -1,0 +1,27 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Local tool settings
+.claude/
+
+# Per-replication files (the combined files in results/power_extension/ are tracked)
+results/power_extension/runs/
+results/power_extension/pilot_runs/
+results/power_extension/x3_runs/
+results/power_extension/runs_mirt/
+results/power_extension/pilot_runs_mirt/
+results/power_extension/m11_pilot/
+results/power_extension/m11_runs/
+results/power_extension/m11_aprime/runs/
+results/power_extension/m11_aprime/pilot_runs/
+results/power_extension/m11_aprime/test_runs/
+results/power_extension/m11_aprime/passes_m11_aprime.rds
+results/power_extension/m11_aprime/fits_m11_aprime.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

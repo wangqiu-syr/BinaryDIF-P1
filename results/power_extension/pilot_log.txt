@@ -1,0 +1,33 @@
+Pilot report: 1200 replication files in results/power_extension/pilot_runs (timing and failures only; no rates read)
+          method pilot_cpu_hours full_cpu_hours full_wall_hours_4cores
+           total           1.890          28.35                   7.09
+    oracle_theta           0.021           0.32                   0.08
+       mimic2011           0.167           2.50                   0.63
+     mh_purified           0.002           0.03                   0.01
+    cml_purified           0.148           2.22                   0.56
+     cml_robust5           0.049           0.73                   0.18
+     cml_robust3           0.039           0.58                   0.15
+      cml_oracle           0.061           0.91                   0.23
+       mimic_msp           0.517           7.76                   1.94
+ tree_anchortest           0.034           0.51                   0.13
+          bundle           0.006           0.09                   0.02
+     lr_purified           0.027           0.41                   0.10
+           broca           0.818          12.27                   3.07
+  oracle_theta_a           0.002           0.03                   0.01
+Lowest share of replications returning a result, by method (X4 criterion .99):
+         method returned_share
+     anchortest              1
+          broca              1
+         bundle              1
+     cml_oracle              1
+   cml_purified              1
+    cml_robust3              1
+    cml_robust5              1
+    lr_purified              1
+    mh_purified              1
+      mimic2011              1
+      mimic_msp              1
+   oracle_theta              1
+ oracle_theta_a              1
+    msp_passes_na robust5_fallbacks robust3_fallbacks     lr_passes_max 
+                0                 0                 0                 6 

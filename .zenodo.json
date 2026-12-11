@@ -1,0 +1,38 @@
+{
+  "title": "Power analysis for DIF detection with binary items",
+  "upload_type": "software",
+  "version": "0.2.0",
+  "description": "<p>DRAFT. A simulation registered on OSF (https://osf.io/35nvh/; 60 conditions x 300 replications) of item-level differential item functioning (DIF) tests for binary items with unequal groups, unequal discrimination and impact, with the code and results behind every number in its report.</p><p>An exact power analysis, computed before any data were generated, predicted the simulated power. Unequal slopes combined with impact create artificial DIF in Rasch-based tests; methods that match on the rest score are biased under impact. Code: MIT.</p>",
+  "creators": [
+    {
+      "name": "Wang, Qiu",
+      "affiliation": "Syracuse University",
+      "orcid": "0000-0003-1635-8050"
+    }
+  ],
+  "keywords": [
+    "differential item functioning",
+    "power analysis",
+    "simulation study",
+    "unequal discrimination",
+    "Mantel-Haenszel",
+    "logistic regression",
+    "MIMIC",
+    "Rasch tree"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://osf.io/35nvh/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24447164",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ],
+  "license": "MIT",
+  "language": "eng"
+}

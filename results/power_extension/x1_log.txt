@@ -1,0 +1,3 @@
+X1 endorsement: max |simulated - exact| = 0.00124 over 100 group x item rates (criterion .002): PASS
+X1 slopes: max |a_hat - a| = 0.0191 (criterion .05), optim convergence 0: PASS
+minutes: 0.4

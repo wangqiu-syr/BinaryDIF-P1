@@ -1,0 +1,4 @@
+combine11: 6000 files, 60000 rows -> replications_mirt.rds, replications_mirt_info.csv
+MD5 against checksums.csv (X2): 0 mismatches; cells 60 of 60, replications per cell 100, complete: TRUE
+Items without a result (all replications): 0
+Rows added to replications.rds (earlier irt2pl_purified rows replaced). Next: Rscript R/15_extension_summary.R

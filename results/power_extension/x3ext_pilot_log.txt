@@ -1,0 +1,1 @@
+X3 extended (Block A replication r vs P0 replication r + 3, r <= 297, methods 1-10): PASS; 800 replication files, 72800 rows, 0 mismatches

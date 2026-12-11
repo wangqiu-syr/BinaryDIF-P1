@@ -1,0 +1,103 @@
+Exact predictions for P1 E1-E3 ( 2026-11-21 20:43:18 UTC )
+
+E1: mean power over i1, i5, i10
+                         quantity    n_R    n_F  n_eq     value
+ power, CML LRT with clean anchor 250.00  50.00  83.3 0.5312000
+               power, theta known 250.00  50.00  83.3 0.5760000
+ power, CML LRT with clean anchor  83.33  83.33  83.3 0.5340667
+               power, theta known  83.33  83.33  83.3 0.5866000
+ power, CML LRT with clean anchor 150.00 150.00 150.0 0.7809000
+               power, theta known 150.00 150.00 150.0 0.8291000
+ power, CML LRT with clean anchor 400.00 100.00 160.0 0.8026000
+               power, theta known 400.00 100.00 160.0 0.8408333
+ power, CML LRT with clean anchor 160.00 160.00 160.0 0.8060667
+               power, theta known 160.00 160.00 160.0 0.8517667
+
+E2: Type I by slope group (mean over items) and the artificial DIF (delta, + = easier for focal)
+  mu n_R n_F slope_group      value      delta
+ 0.0 250  50        high 0.05000000  0.0000000
+ 0.5 250  50        high 0.06450000  0.1401667
+ 0.0 400 100        high 0.05000000  0.0000000
+ 0.5 400 100        high 0.07806667  0.1401667
+ 0.0 150 150        high 0.05000000  0.0000000
+ 0.5 150 150        high 0.07650000  0.1402000
+ 0.0 250  50         low 0.05000000  0.0000000
+ 0.5 250  50         low 0.06410000 -0.1310333
+ 0.0 400 100         low 0.05000000  0.0000000
+ 0.5 400 100         low 0.07726667 -0.1310333
+ 0.0 150 150         low 0.05000000  0.0000000
+ 0.5 150 150         low 0.07573333 -0.1310000
+ 0.0 250  50         mid 0.05000000  0.0000000
+ 0.5 250  50         mid 0.05000000  0.0032500
+ 0.0 400 100         mid 0.05000000  0.0000000
+ 0.5 400 100         mid 0.05000000  0.0033250
+ 0.0 150 150         mid 0.05000000  0.0000000
+ 0.5 150 150         mid 0.05000000  0.0033250
+
+E2: per item at mu = 0.5
+ n_R n_F item slope   delta  value
+ 150 150   i1   1.0  0.0029 0.0500
+ 150 150   i2   0.7 -0.1320 0.0744
+ 150 150   i3   1.4  0.1437 0.0731
+ 150 150   i4   0.7 -0.1302 0.0769
+ 150 150   i5   1.0  0.0031 0.0500
+ 150 150   i6   1.4  0.1356 0.0788
+ 150 150   i7   1.0  0.0031 0.0500
+ 150 150   i8   0.7 -0.1308 0.0759
+ 150 150   i9   1.4  0.1413 0.0776
+ 150 150  i10   1.0  0.0042 0.0500
+ 250  50   i1   1.0  0.0030 0.0500
+ 250  50   i2   0.7 -0.1313 0.0628
+ 250  50   i3   1.4  0.1431 0.0618
+ 250  50   i4   0.7 -0.1302 0.0647
+ 250  50   i5   1.0  0.0030 0.0500
+ 250  50   i6   1.4  0.1355 0.0656
+ 250  50   i7   1.0  0.0030 0.0500
+ 250  50   i8   0.7 -0.1316 0.0648
+ 250  50   i9   1.4  0.1419 0.0661
+ 250  50  i10   1.0  0.0040 0.0500
+ 400 100   i1   1.0  0.0030 0.0500
+ 400 100   i2   0.7 -0.1314 0.0749
+ 400 100   i3   1.4  0.1432 0.0729
+ 400 100   i4   0.7 -0.1302 0.0785
+ 400 100   i5   1.0  0.0031 0.0500
+ 400 100   i6   1.4  0.1355 0.0803
+ 400 100   i7   1.0  0.0031 0.0500
+ 400 100   i8   0.7 -0.1315 0.0784
+ 400 100   i9   1.4  0.1418 0.0810
+ 400 100  i10   1.0  0.0041 0.0500
+
+E3
+ items  mu n_R n_F    ncp  value
+   2PL 0.0 150 150 0.0000 0.0500
+   2PL 0.0 250  50 0.0000 0.0500
+   2PL 0.0 400 100 0.0000 0.0500
+   2PL 0.5 150 150 1.2018 0.0919
+   2PL 0.5 250  50 0.6621 0.0717
+   2PL 0.5 400 100 1.2721 0.0947
+ Rasch 0.0 150 150 0.0000 0.0500
+ Rasch 0.0 250  50 0.0000 0.0500
+ Rasch 0.0 400 100 0.0000 0.0500
+ Rasch 0.5 150 150 0.0000 0.0500
+ Rasch 0.5 250  50 0.0000 0.0500
+ Rasch 0.5 400 100 0.0000 0.0500
+
+R version 4.3.3 (2024-02-29)
+Platform: x86_64-pc-linux-gnu (64-bit)
+Running under: Ubuntu 24.04.5 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+locale:
+[1] C
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.3.3

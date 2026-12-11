@@ -1,0 +1,9 @@
+Method 11 pilot report: 1200 replication files (timing and completion only; no rates read)
+mirt 1.48; R version 4.3.3 (2024-02-29)
+Projection for the full run (protocol section 7: if > 48 h, run 100 replications):
+ reps_per_cell cpu_hours wall_hours
+           300      99.8       24.9
+           100      33.3        8.3
+(wall hours on 4 cores)
+Lowest share of replications returning a result (X4 criterion .99): 1.000
+Replications with some items NA: 0; non-converged fits in total: 65

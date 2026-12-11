@@ -1,0 +1,36 @@
+report/check/number_check.R
+New report: report/report.md (812 lines)
+Source: report_v2_47bd734.md (1015 lines; lab notebook 47bd734:papers/p1/report/report.md)
+Results files read: 90 text files under results/power_extension/
+
+Numeric tokens in the new report: 1976 (535 distinct)
+  found in the V2 report:              1976
+  not in V2 but in results files:      0
+  NOT FOUND: 0 
+
+Distinct numbers in V2 that no longer appear in the new report: 121
+  2023 9,243 0.54 0.67 33 4.1 13,753 2001 2002 2021 2020 19 56,705 45,133 9,965 3,223 6,020 0.88
+  .967 2.35 0.426 286 772 6,091 685 1,466 576 419 .869 .990 643 .739 .744 332 .969 1.000 .947
+  .792 .942 .614 .980 .968 377 .963 .998 .896 106 4.3 1995 90 16 2014 1973 4.4 0.43 .06 0.42 0.12
+  0.23 .08 0.25 0.11 0.03 .11 0.10 0.01 0.32 0.24 .15 0.19 .19 0.27 0.53 0.00 0.29 .09 .13 58.0
+  33.4 1.1 0.96 345678 3.0 8.0 0.87 0.47 0.48 4.5 0.36 0.81 4.6 0.02 0.09 .98 .99 2022 03 04 07
+  00 123 140 02291180 495 508 10705511.2014.919210 57 10.1111 .2517 6161.1995 02031 0001 39 591
+  601 10.1017 0033291708003875 08 .2333 8504.2012 02290
+
+Lines in the new report that are not lines of V2 (the edits): 14
+  | # Power analysis for DIF detection with binary items
+  | Supplement: `supplement_deviations.md` (implementation records and deviations from the
+  | registered protocol).
+  | gain.
+  | unequal discrimination, Mantel–Haenszel, logistic regression
+  | This report extends that work in two directions.
+  | ![Figure 1](../papers/p1/results/figure1_power_neq.png)
+  | ![Figure 2](../papers/p1/results/figure2_type1_slope.png)
+  | ![Figure 3](../papers/p1/results/figure3_broca_vs_lr.png)
+  | ![Figure 4](../papers/p1/results/figure4_aim4_clean_bias.png)
+  | ## 4. Discussion
+  | - Uniform DIF only.
+  | ## 5. Conclusions
+  | 2016). Full `sessionInfo()` outputs are in `results/power_extension/` and `papers/p1/results/`.
+
+RESULT: PASS

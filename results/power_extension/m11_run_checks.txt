@@ -1,0 +1,5 @@
+Method 11 run checks, 2026-12-05 21:11 UTC (no rates read)
+Pilot vs run, reps 1-20: 1200 of 1200 replication files identical (stat, p, est, se)
+18000 info rows; cells 60 ; reps per cell 300-300 ; MD5 vs checksums: TRUE 
+mirt: 1.48 | R: R version 4.3.3 (2024-02-29) 
+X4: lowest share of replications returning a result 1.000 (criterion .99); replications with some items NA: 0 (m11_run_report.txt)

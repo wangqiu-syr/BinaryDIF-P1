@@ -1,0 +1,9 @@
+A' guard report, run (2026-12-07 08:29 UTC)
+Folder results/power_extension/m11_aprime/runs: 6000 replication files (60000 item rows)
+Exact guard (identical() vs the cloud run's unrounded files, results/power_extension/m11_runs): 6000 of 6000 replications pass; stat 6000, p 6000, passes 6000
+  (diagnostic, not part of the guard) old est identical in 6000, old se identical in 6000 replications
+Decision check (two-sided p < .05) vs the laptop rows (replications.rds, irt2pl_purified): 60000 of 60000 item tests match (60000 rows matched by key)
+Guard verdict: PASS
+
+Counts: distinct fits 149690, non-converged 132; final-pass fit errors 0; Wald SE failures 0; raw LR < 0 in 43 item tests
+Seconds per replication: mean 25.5, max 982.3

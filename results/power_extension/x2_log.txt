@@ -1,0 +1,4 @@
+X2 regeneration: 18000 data sets, identical on regeneration: PASS
+X2 all 18000 P1 data sets distinct: TRUE
+Seed overlap: Block A replication r equals P0 replication r + 3 (same cell) in 11880 of 11880 comparisons
+minutes: 0.6
