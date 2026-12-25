@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this report or its code, please cite it as below."
 type: software
-title: "Power analysis for DIF detection with binary items"
+title: "When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact"
 # DRAFT: version, date-released, doi and repository-code to be set at the first release.
 version: 0.2.0
 license: MIT

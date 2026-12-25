@@ -1,4 +1,4 @@
-# Power analysis for DIF detection with binary items (P1)
+# When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact (P1)
 
 A simulation registered on OSF (https://osf.io/35nvh/), with the code, results and report behind
 every number.
@@ -15,19 +15,63 @@ December 2026 · DOI: to be assigned at the first Zenodo release
 
 ## Key findings
 
-1. **Power is set by the harmonic-mean group size, and an exact power analysis predicts it.** In 60
-   conditions × 300 replications, every pooled quantity was within 1.4 Monte Carlo standard errors
-   of its exact value. At 250 + 50 examinees, the purified CML likelihood-ratio test, purified
-   Mantel–Haenszel (MH) and MIMIC with scale purification (M-SP) reached power of .40–.42, about
-   .27 lower than at 150 + 150 (E1).
-2. **Unequal slopes with impact create artificial DIF in Rasch-based tests.** The CML test showed
-   about ±0.14 logits of artificial DIF, with Type I error up to .084; MH about half as much
-   (.047–.056); M-SP held the level (E2). The Rasch tree split without DIF in up to 11% of
-   replications (E3).
-3. **Matching on the rest score fails under impact.** Logistic regression and BROCA-DIF had Type I
-   error up to .229 and biased every item by about −0.35 to −0.41 logits, a bias that does not
-   shrink with n. MIMIC without the impact path reached .603.
-4. **A 2PL IRT likelihood-ratio test offered no gain** over M-SP or MH.
+1. **Impact is what separates the methods.** Impact means that the two groups differ in mean
+   ability. Without impact, all rated methods except the Rasch tree (more cautious) and the
+   ungated anchortest (up to .073) kept their Type I error near .05. With an impact
+   of half a standard deviation, three methods failed: MIMIC, baseline specification (no group
+   effect on the factor, so it assumes equal mean ability), logistic regression and BROCA-DIF. Their
+   Type I error rose to between .08 and .60, and they lost more than half of their power. These
+   methods mistake a real difference in ability for DIF.
+2. **Four methods held up in most conditions.** They are Mantel–Haenszel, M-SP, the 2PL IRT LRT and
+   the CML LRT, each with a purified anchor. With Rasch items, and with 2PL items when the groups had
+   equal ability, all four kept Type I error within the registered band of .035–.065. The one
+   setting that troubled them, unequal slopes combined with impact, is described in finding 3. All
+   four reached 75–86% of the power of a benchmark test that knows which items are free of DIF. None
+   was consistently more powerful than the others.
+3. **Unequal item slopes combined with impact create false DIF.** An item's slope is how sharply it
+   separates low from high ability. When slopes differ and the groups also differ in ability, tests
+   built on the Rasch model, which assumes equal slopes, see DIF that is not there. On the low-slope
+   items (slope 0.7) at 400 + 100 with impact, the CML LRT reached .108. Mantel–Haenszel (.066) and
+   M-SP (.068) stayed at the edge of the band, and the 2PL IRT LRT reached .077 (100 replications;
+   MCSE about .016, so within Monte Carlo error of the band). Of the four methods, only the CML LRT
+   clearly fails in this setting.
+4. **The Rasch tree trades power for caution.** It tests items only after a global test finds a
+   difference between the groups. That global test fires too often under unequal slopes with impact
+   (up to .11), but the tree's item flags stay cautious. Over all ten items in the conditions without
+   DIF, it flagged at most .022 of the items (single items up to .037, within Monte Carlo error),
+   against about .05 for the four methods above. At 50 per group, with one-way DIF, it has 36–60% of
+   Mantel–Haenszel's power (41–73% with mixed DIF). With DIF of 0.8 logits it matches the purified
+   methods' power from about 150 per group. With Rasch items, its power is .65–.68 against .66–.72
+   for Mantel–Haenszel at 150–160 per group, and .91–.93 against .90–.91 at 250.
+5. **The smaller group sets the power.** Power depends on the harmonic mean of the
+   two group sizes, n_eq = 2/(1/n_R + 1/n_F), which is pulled toward the smaller group. Groups of 250
+   and 50 have the power of two groups of 83, and groups of 400 and 100 have the power of two groups
+   of 160. An exact power calculation predicted the simulated power closely (.531 against .529 at
+   250 + 50). Adding examinees to the larger group does little to raise power.
+
+**Recommendation of each method by condition**
+
+| Method | Rasch items, no impact | Rasch items, impact 0.5 SD | 2PL items, no impact | 2PL items, impact 0.5 SD |
+|---|---|---|---|---|
+| Mantel–Haenszel, purified | ✅ | ✅ | ✅ | ⚠️ |
+| MIMIC with scale purification (M-SP) | ✅ | ✅ | ✅ | ⚠️ |
+| 2PL IRT LRT, purified (mirt) | ✅ | ✅ | ✅ | ⚠️ |
+| CML LRT, purified | ✅ | ✅ | ✅ | ⚠️ |
+| CML LRT, robust anchor (k = 5) | ✅ | ⚠️ | ✅ | ⚠️ |
+| Rasch tree + anchortest | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
+| anchortest without the tree's gate | ⚠️ | ⚠️ | ⚠️ | ⚠️ |
+| Logistic regression, purified | ✅ | ❌ | ✅ | ❌ |
+| BROCA-DIF (exploratory) | ✅ | ❌ | ✅ | ❌ |
+| MIMIC, baseline specification | ✅ | ❌ | ✅ | ❌ |
+
+✅ recommended: Type I error within .035–.065 (the registered band) over all ten items, not above
+.065 on the items with the lowest or highest slopes, and power at least .70 of the benchmark's.
+⚠️ partly: either the Type I error or the power falls short. ❌ not recommended: Type I error above
+.065 and power under .70 of the benchmark's. The ratings are
+exploratory, not a registered test. 2PL = two-parameter logistic; IRT = item response theory; CML =
+conditional maximum likelihood; LRT = likelihood-ratio test. Method names are those of P0 (its
+Table 7). For the numbers behind each cell, the rules and the registered hypotheses' verdicts, see
+Table 3 and §3 of the [report](report/report.md).
 
 ## Layout
 
@@ -37,7 +81,7 @@ December 2026 · DOI: to be assigned at the first Zenodo release
 | `R/13_extension_predict_registered.R` | the version that computed the registered predictions |
 | `R/14_extension_run.R` | the run script (methods 1–13, checks X1–X3, pilot and full run) |
 | `R/15_extension_summary.R` | rates, MCSEs, hypotheses and exhibits' input tables |
-| `R/16`–`R/20` | method 11 (`mirt`) runs, its platform comparison and A′ rerun, summary diffs and S3 checks |
+| `R/16`–`R/20` | method 11 (`mirt`) runs, the platform comparison, the corrected rerun, and check scripts |
 | `R/power/` | `extension_methods.R`, `exact_power.R` (P1); `pilot_methods.R`, `study_methods.R` (frozen copies of P0 code) |
 | `R/functions.R` | frozen copy of P0 code |
 | `tests/test_extension.R` | unit tests (35) |
@@ -67,7 +111,8 @@ first committed at tag `p1-runscript-cc47a17`.
 Run every script from the repository root.
 
 - **Software.** Methods 1–10, 12 and 13, the summaries and the exhibits: R 4.3.3 with lavaan
-  0.6-17, psychotree 0.16-0, psychotools 0.7-3 and ggplot2 3.4.4. Method 11: R 4.5.1 with `mirt`
+  0.6-17, psychotree 0.16-0, psychotools 0.7-3 and ggplot2 3.4.4; Figures 1, 2 and 4 were re-rendered
+  with new method names in R 4.5.1 with ggplot2 4.0.3. Method 11: R 4.5.1 with `mirt`
   1.48 (the corrected rerun used R 4.3.3 with `mirt` 1.48). Each run's `sessionInfo()` is stored
   beside its output.
 - **Tests:** `Rscript tests/test_extension.R` (35 tests; rewrites
@@ -89,7 +134,7 @@ Run every script from the repository root.
 
 ## How to cite
 
-Wang, Q. (2026). *Power analysis for DIF detection with binary items* [Computer software]. Zenodo.
+Wang, Q. (2026). *When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact* [Computer software]. Zenodo.
 DOI to be assigned at the first release. Registration: https://osf.io/35nvh/.
 
 Citation metadata: [`CITATION.cff`](CITATION.cff).

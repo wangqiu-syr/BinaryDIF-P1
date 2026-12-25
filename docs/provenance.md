@@ -43,6 +43,40 @@ number was changed: `report/check/number_check.txt` lists the check and every ed
 V2 was taken from a working branch of the lab notebook, commit `47bd734` only (three files, by
 `git show`). Nothing else from that branch is in this repository.
 
+## Changes after the first commit
+
+2026-12-10, in this repository (not in the lab notebook):
+- **Recommendation table and key findings.** `report/report.md` opens §3 with a new Table 3 (each
+  method's rating by condition, with its note) and five key findings. The abstract is rewritten
+  around the findings. The former Tables 3–8 are renumbered 4–9, here and in
+  `report/supplement_deviations.md`. The README's key findings and recommendation table follow the
+  report. `report/check/number_check.R` gained a Part 2 that recomputes every Table 3 cell and the
+  findings' derived numbers from `results/power_extension/summary/rates.csv` and
+  `rates_slope_2pl.csv`.
+- **P0's method names.** Method labels in the report, the README and the figures follow P0's report,
+  Table 7 (method 3: "MIMIC, baseline specification"), except that method 8 is "Rasch tree +
+  anchortest", without P0's "(baseline)". In Table 3, anchortest without the tree's gate is rated partly
+  for 2PL items without impact, as the table's rule requires (its lowest- or highest-slope items reach .078). `papers/p1/R/p1_figures.R` changed in its
+  labels only, plus two layout fixes: Figure 4's legend has four rows, and Figure 2's x-axis limits
+  are unnamed so that ggplot2 4 keeps the slope labels. Figures 1, 2 and 4 (PNG and PDF) were
+  re-rendered in R 4.5.1 with ggplot2 4.0.3 and the original font (DejaVu Sans);
+  `papers/p1/results/p1_figures_rerender_sessionInfo.txt` records the run. The blob hashes in the
+  table below no longer hold for `p1_figures.R` and the six re-rendered figure files; Figure 3 and
+  the other files in `papers/p1/results/` are unchanged.
+- **Title and rating symbols.** The title is now "When groups differ: A registered simulation of DIF
+  tests for binary items under unequal groups, unequal discrimination and impact" (README, report,
+  `CITATION.cff`, `.zenodo.json`). The ratings in Table 3 and the README use ✅ recommended,
+  ⚠️ partly and ❌ not recommended.
+
+2026-12-11:
+- **Findings, rule and terms.** Findings 1, 3 and 4 (README, abstract, report §3) state the tree's
+  Type I error over all ten items (.022; single items up to .037, from `item_rates.csv`) and its
+  power at 50 per group with mixed DIF and at 250 per group. "Extreme-slope items" now means only
+  the six-item pool of hypothesis E2; Table 3's brackets are "the items with the lowest or highest
+  slope", and the note says where each maximum lies. The rating rule checks those items for
+  inflation only (not above .065); no rating changed. The Table 3 note states that method 11 ran 100
+  replications. `report/check/number_check.R` recomputes the new numbers.
+
 ## P0 files
 
 `R/functions.R`, `R/power/pilot_methods.R` and `R/power/study_methods.R` are frozen copies of P0

@@ -8,6 +8,9 @@
 # method 13, now in Figure 2). Figure 2's y-axis stops at .14: off-scale rates are not drawn, their lines break,
 # and an arrow in the method's colour, labelled with the rate, marks each at the top edge. The .035-.065 band is
 # drawn only where rule E2(c) applies (mu = 0); the black dash is in the legend as E2(a)'s target. Figure 4 picks up method 11's A' rows from aim4_pooled.csv.
+# 2026-12-10: legend and panel labels use P0's method names (P0 report, Table 7; method 8 without "(baseline)"). Figure 4's legend
+# now has 4 rows (the longer names do not fit in 3); Figure 2's x limits are unname()d (ggplot2 >= 4 labels named limits
+# by their names; no change under 3.4.4).
 suppressPackageStartupMessages(library(ggplot2))
 set.seed(20261124)  # nothing random below; set for the record
 out <- "papers/p1/results"; dir.create(out, showWarnings = FALSE, recursive = TRUE)
@@ -15,7 +18,7 @@ rd <- function(f) read.csv(file.path("results/power_extension/summary", f))
 
 # Methods shown, in fixed order, with fixed colours (categorical slots 1-5, validated) and shapes
 meth <- c(cml_purified = "CML LRT, purified", mh_purified = "Mantel–Haenszel, purified",
-          mimic_msp = "MIMIC, scale purification (M-SP)", irt2pl_purified = "2PL IRT LRT, purified (mirt)",
+          mimic_msp = "MIMIC with scale purification (M-SP)", irt2pl_purified = "2PL IRT LRT, purified (mirt)",
           lr_purified = "Logistic regression, purified")
 cols <- setNames(c("#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"), meth)
 shps <- setNames(c(16, 17, 15, 18, 25), meth)
@@ -24,7 +27,7 @@ meth6 <- c(meth, broca = "BROCA-DIF (exploratory)")
 cols6 <- setNames(c(cols, "#008300"), meth6); shps6 <- setNames(c(shps, 4), meth6)
 # The Rasch tree (method 8: tree gate + anchortest) takes categorical slot 7 (#6250d6, as in Figure 4's validated
 # 7-slot palette; the tree has no estimate, so it never shares a figure with Figure 4's MIMIC slot-7 series)
-tree <- c(tree_gated = "Rasch tree (gate) + anchortest")
+tree <- c(tree_gated = "Rasch tree + anchortest")
 meth2t <- c(meth, tree); cols2t <- setNames(c(cols, "#6250d6"), meth2t); shps2t <- setNames(c(shps, 3), meth2t)
 meth7 <- c(meth, tree, meth6["broca"]); cols7 <- setNames(c(cols2t, "#008300"), meth7); shps7 <- setNames(c(shps2t, 4), meth7)
 ink <- "#0b0b0b"; ink2 <- "#52514e"; grid <- "#e4e3df"; benchcol <- "#52514e"
@@ -40,7 +43,7 @@ fmt <- function(x) sub("^0\\.", ".", sprintf("%.2f", x))
 # Redesigned in S3 (2026-12-08) at the author's request: both impacts, so that the methods whose power collapses
 # under impact (logistic regression, BROCA-DIF) are not shown only at μ = 0. 2 x 4 panels, fixed scales.
 r <- rd("rates.csv")
-m1 <- c(cml_oracle = "Benchmark: CML LRT, clean anchor", cml_purified = meth[["cml_purified"]],
+m1 <- c(cml_oracle = "CML LRT, true clean anchor (benchmark)", cml_purified = meth[["cml_purified"]],
         mh_purified = meth[["mh_purified"]], mimic_msp = meth[["mimic_msp"]], irt2pl_purified = meth[["irt2pl_purified"]],
         tree, lr_purified = meth[["lr_purified"]], broca = meth6[["broca"]])
 f1 <- r[r$items == "Rasch" & r$direction == "one-way" & r$dif == 0.8 & r$method %in% names(m1), ]
@@ -162,7 +165,7 @@ p2 <- ggplot(f2, aes(slope, y, colour = method, shape = method, fill = method, g
   scale_colour_manual(values = cols7) + scale_fill_manual(values = cols7) + scale_shape_manual(values = shps7) +
   scale_linetype_manual(values = "solid", name = NULL) +
   scale_y_continuous(labels = fmt, breaks = seq(0, CAP, .02)) +
-  scale_x_discrete(limits = slev, expand = expansion(add = .55)) +
+  scale_x_discrete(limits = unname(slev), expand = expansion(add = .55)) +
   labs(x = "Item slope (a)", y = "Type I error (pooled over the items in the slope group)") +
   guides(colour = guide_legend(nrow = 3, order = 1), shape = guide_legend(nrow = 3, order = 1),
          fill = guide_legend(nrow = 3, order = 1),
@@ -206,12 +209,12 @@ ggsave(file.path(out, "figure3_broca_vs_lr.png"), p3, width = 7.5, height = 4.2,
 
 # ---- Figure 4: aim 4, clean-item DIF estimates (Block A, Rasch items, one-way DIF of 0.8 logits on i1, i5, i10)
 # Bias (truth 0) and coverage of est ± 1.96 SE, pooled over the seven clean items, against n per group.
-# M-SP and the MIMIC without impact path estimate on their own latent scale (no conversion pre-specified): drawn dashed; their
+# M-SP and the baseline MIMIC estimate on their own latent scale (no conversion pre-specified): drawn dashed; their
 # bias is in latent units, not logits, so only its sign and trend compare with the others. Coverage compares directly.
 a4 <- rd("aim4_pooled.csv")
-m4 <- c(cml_oracle = "Benchmark: CML LRT, clean anchor", meth6[c("cml_purified", "mh_purified", "irt2pl_purified",
+m4 <- c(cml_oracle = "CML LRT, true clean anchor (benchmark)", meth6[c("cml_purified", "mh_purified", "irt2pl_purified",
                                                              "lr_purified", "broca", "mimic_msp")],
-        mimic2011 = "MIMIC without impact path")
+        mimic2011 = "MIMIC, baseline specification")
 c4 <- c(setNames("#52514e", m4[1]), cols6[m4[2:7]], setNames("#6250d6", m4[8]))   # 7-slot palette validated
 s4 <- c(setNames(1, m4[1]), shps6[m4[2:7]], setNames(0, m4[8]))
 l4 <- setNames(ifelse(names(m4) %in% c("mimic_msp", "mimic2011"), "22", "solid"), m4)
@@ -238,8 +241,8 @@ p4 <- ggplot(f4, aes(n_R, y, colour = method, shape = method, fill = method, lin
   scale_x_continuous(breaks = c(50, 100, 150, 250)) +
   scale_y_continuous(labels = function(x) sub("0\\.", ".", sprintf("%.2f", x)) |> sub(pattern = "^-", replacement = "−")) +
   labs(x = "Group size (equal groups, n per group)", y = NULL) +
-  guides(colour = guide_legend(nrow = 3), shape = guide_legend(nrow = 3), fill = guide_legend(nrow = 3),
-         linetype = guide_legend(nrow = 3)) +
+  guides(colour = guide_legend(nrow = 4), shape = guide_legend(nrow = 4), fill = guide_legend(nrow = 4),
+         linetype = guide_legend(nrow = 4)) +
   theme_p1 + theme(strip.placement = "outside", strip.text.y.left = element_text(angle = 90, hjust = .5),
                    panel.grid.major.x = element_blank())
 ggsave(file.path(out, "figure4_aim4_clean_bias.pdf"), p4, width = 7.5, height = 6.2, device = cairo_pdf)

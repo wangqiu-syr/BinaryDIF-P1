@@ -1,4 +1,4 @@
-# Power analysis for DIF detection with binary items
+# When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact
 
 [Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Working draft, version 2 · December 2026 · DOI: to be assigned at the first Zenodo release
 
@@ -8,18 +8,22 @@ registered protocol).
 
 ## Abstract
 
-Power was set by the harmonic-mean group size, and an exact power analysis predicted it. In a
-simulation registered on OSF (60 conditions, 300 replications each), every pooled quantity was
-within 1.4 Monte Carlo standard errors of its exact value. At 250 + 50 examinees, the purified
-conditional maximum likelihood (CML) likelihood-ratio test, purified Mantel–Haenszel (MH) and MIMIC
-with scale purification (M-SP) reached power of .40–.42, about .27 lower than at 150 + 150. When
-item slopes differed and the groups differed in mean ability (impact), the CML test showed
-artificial differential item functioning (DIF) of about ±0.14 logits, with Type I error up to .084.
-MH showed about half as much (.047–.056), M-SP held the level, and the Rasch tree split without DIF
-in up to 11% of replications. Logistic regression and BROCA-DIF, which match on the rest score, had
-Type I error up to .229 under impact and biased every item by about −0.35 to −0.41 logits, a bias
-that does not shrink with n. MIMIC without the impact path reached .603. A 2PL IRT test offered no
-gain.
+A simulation registered on OSF (60 conditions, 300 replications each) compared 13 methods for
+detecting uniform differential item functioning (DIF) in ten binary items. (1) A group difference
+in mean ability (impact) separated the methods. Without impact, all rated methods except the Rasch
+tree (more cautious) and the ungated anchortest (up to .073) kept Type I error near .05. With
+impact of 0.5 SD, MIMIC, baseline specification (no group effect on the factor, so it assumes equal
+mean ability), logistic regression and BROCA-DIF had Type I error of .08–.60 and about 40% of the
+benchmark's power (20% for the baseline MIMIC). (2) Four methods were safe with Rasch
+items and with 2PL items without impact: Mantel–Haenszel, purified (MH); MIMIC with scale
+purification (M-SP); the 2PL IRT LRT, purified (mirt); and the conditional-ML Rasch
+likelihood-ratio test (CML LRT), purified. They reached 75–86% of the benchmark's power. (3)
+Unequal slopes with impact created false DIF for the CML LRT: .108 on the low-slope items (slope
+0.7) at 400 + 100. MH (.066), M-SP (.068) and the 2PL IRT LRT (.077; 100 replications) stayed
+within Monte Carlo error of the band of .035–.065. (4) The Rasch tree flagged at most .022 of items
+without DIF but had 36–60% of MH's power at 50 per group. (5) Power was set by the harmonic-mean
+group size: 250 + 50 behaved like 83 + 83, and exact power predicted simulated power (.531 against
+.529). A large reference group cannot make up for a small focal group.
 
 *Keywords:* differential item functioning, power analysis, DIF methods, simulation study,
 unequal discrimination, Mantel–Haenszel, logistic regression
@@ -45,7 +49,7 @@ An earlier report (P0; Wang, 2026) addressed these questions for equal groups an
 discriminating (Rasch) items. In a 10-item Rasch design with three items of uniform DIF, the power
 of any valid item test is capped by the design: about .36 at 50 examinees per group against 0.8
 logits. Power of .80 per item needs about 160–195 per group for 0.8 logits and about 380 for 0.5.
-MIMIC without the impact path is valid only when the groups have equal means. The purified CML
+MIMIC, baseline specification (no group effect on the factor, so it assumes equal mean ability), is valid only when that assumption holds. The purified CML
 likelihood-ratio test (LRT), purified Mantel–Haenszel and M-SP are interchangeable and hold the 5%
 level.
 
@@ -155,7 +159,7 @@ Each method is applied to every data set. Table 2 lists them. Four terms recur.
   item parameters are stable across the grouping variable with a score-based test. With one binary
   grouping variable, a split at α = .05 is a global test that all ten item parameters are equal in
   the two groups. Method 8 tests items (with anchortest) only after the tree splits; the tree acts
-  as a screen, labelled "gate" in the tables and figures.
+  as a screen, the "gate".
 
 **Table 2**
 
@@ -164,14 +168,14 @@ Each method is applied to every data set. Table 2 lists them. Four terms recur.
 | # | Method (label in tables) | Matching or anchor | DIF estimate δ̂_j |
 |---|---|---|---|
 | 1 | Benchmark: θ known | true θ as an offset in a logistic regression of the item on group | logits |
-| 2 | Benchmark: CML LRT, clean anchor | the seven true clean items | logits |
-| 3 | MIMIC without impact path | none: all ten direct effects free, no regression of the factor on group | latent probit units |
-| 4 | MIMIC, scale purification (M-SP) | factor regressed on group; purified anchor (at most four passes) | latent probit units |
+| 2 | CML LRT, true clean anchor (benchmark) | the seven true clean items | logits |
+| 3 | MIMIC, baseline specification | none: all ten direct effects free, no regression of the factor on group | latent probit units |
+| 4 | MIMIC with scale purification (M-SP) | factor regressed on group; purified anchor (at most four passes) | latent probit units |
 | 5 | Mantel–Haenszel, purified | total score T; purified; no continuity correction | logits (log of the common odds ratio) |
 | 6 | CML LRT, purified | purified anchor; studied item split into reference and focal versions | logits |
-| 7 | CML LRT, robust anchor (5 items; 3 items) | the k = 5 or 3 items whose group difference is closest to the median difference | logits |
-| 8 | Rasch tree (gate) + anchortest | items tested only if the tree splits; anchortest's forward anchor | logits |
-| 9 | anchortest, no gate | anchortest's forward anchor, Wald tests | logits |
+| 7 | CML LRT, robust anchor (k = 5; k = 3) | the k = 5 or 3 items whose group difference is closest to the median difference | logits |
+| 8 | Rasch tree + anchortest | items tested only if the tree splits; anchortest's forward anchor | logits |
+| 9 | anchortest without the tree's gate | anchortest's forward anchor, Wald tests | logits |
 | 10 | Bundle test | one common shift on i1, i5 and i10; the other seven items as the anchor | logits |
 | 11 | 2PL IRT LRT, purified (mirt) | multiple-group 2PL; purified anchor; 100 replications | logits |
 | 12 | Logistic regression, purified | rest score R; purified | logits |
@@ -189,8 +193,8 @@ It then tests an item by adding that item's direct effect of group: DIF is the g
 item, given the factor (Woods, Oltmanns, & Turkheimer, 2009; see also Finch, 2005; Woods, 2009). A
 model with this impact path and a direct effect of group on every item is not identified, so at
 least one item must be assumed DIF-free (Woods et al., 2009). M-SP (method 4; Wang, Shih, & Yang,
-2009) keeps the impact path and selects the DIF-free items by purification. Method 3, "MIMIC
-without impact path", instead frees all ten direct effects and omits the factor-on-group path. This
+2009) keeps the impact path and selects the DIF-free items by purification. Method 3, "MIMIC,
+baseline specification", instead frees all ten direct effects and omits the factor-on-group path. This
 identifies the model by assuming that the groups have equal means. It is the specification of the
 2011 study that P0 re-examined, and it is kept here only as a negative comparator.
 
@@ -283,22 +287,126 @@ group.
 
 The registered E2 predictions placed the focal group at N(+μ, 1) instead of N(−μ, 1). The corrected
 values differ only in the sign of E2's artificial DIF: the high-slope items are harder for the focal
-group (δ\* < 0) and the low-slope items easier (δ\* > 0). Table 5 gives the corrected values, and
-Table 7 reports E2 with both.
+group (δ\* < 0) and the low-slope items easier (δ\* > 0). Table 6 gives the corrected values, and
+Table 8 reports E2 with both.
 
 ## 3. Simulation results
 
-The results are organized by finding (Siepe et al., 2024): group sizes and power, unequal
-discrimination, matching on the rest score, the 2PL IRT test and the DIF estimates. Table 7 gives
-the verdicts on the hypotheses: E1 and E3 were supported. E2 was not supported with the registered
-predictions and was partly supported with the corrected ones.
+**Table 3**
+
+*Recommendation of Each Method by Condition: Type I Error (Range Over Conditions) and Power Relative to the Benchmark*
+
+| # | Method | Rasch items, no impact | Rasch items, impact 0.5 SD | 2PL items, no impact | 2PL items, impact 0.5 SD | Overall |
+|---|---|---|---|---|---|---|
+| 5 | Mantel–Haenszel, purified | ✅ .044–.055; .75 | ✅ .047–.054; .76 | ✅ .041–.047; .80 | ⚠️ .049–.052 [.066]; .79 | **Recommended**; at the band's edge on the low-slope items when slopes differ under impact |
+| 4 | MIMIC with scale purification (M-SP) | ✅ .047–.059; .78 | ✅ .053–.057; .76 | ✅ .042–.046; .83 | ⚠️ .048–.054 [.068]; .83 | **Recommended**; at the band's edge as for MH |
+| 11 | 2PL IRT LRT, purified (mirt) | ✅ .037–.060; .75 | ✅ .040–.058; .76 | ✅ .037–.046; .79 | ⚠️ .044–.068 [.077]; .86 | **Recommended**; slightly liberal when slopes differ under impact |
+| 6 | CML LRT, purified | ✅ .044–.054; .79 | ✅ .048–.057; .78 | ✅ .043–.049; .82 | ⚠️ .054–.068 [.108]; .81 | **Recommended**, but not when slopes differ under impact |
+| 7 | CML LRT, robust anchor (k = 5) | ✅ .037–.051; .73 | ⚠️ .034–.044; .73 | ✅ .036–.044; .79 | ⚠️ .046–.057 [.087]; .77 | Partly |
+| 8 | Rasch tree + anchortest | ⚠️ .005–.015; .61 | ⚠️ .009–.013; .60 | ⚠️ .008–.009; .76 | ⚠️ .014–.022 [.031]; .78 | Partly: conservative; with DIF of 0.8 logits, power equal to the purified methods' from n_eq ≥ 150 |
+| 9 | anchortest without the tree's gate | ⚠️ .056–.073; .86 | ⚠️ .062–.072; .85 | ⚠️ .057–.059; .87 | ⚠️ .067–.084 [.132]; .87 | Partly: liberal |
+| 12 | Logistic regression, purified | ✅ .046–.058; .95 | ❌ .081–.229; .39 | ✅ .043–.051; 1.00 | ❌ .095–.161 [.209]; .43 | Only without impact (rest-score matching) |
+| 13 | BROCA-DIF (exploratory) | ✅ .049–.061; .97 | ❌ .086–.238; .40 | ✅ .044–.052; 1.01 | ❌ .101–.168 [.224]; .43 | Only without impact (rest-score matching) |
+| 3 | MIMIC, baseline specification | ✅ .046–.056; .98 | ❌ .167–.603; .21 | ✅ .042–.049; .99 | ❌ .231–.441 [.594]; .20 | **Not recommended** (impact is rarely known to be zero) |
+
+*Note.* Each cell gives the Type I error (range over the no-DIF conditions, all 10 items) and the
+power relative to the benchmark (mean over the one-way-DIF conditions of the method's power ÷
+the power of the CML LRT, true clean anchor (benchmark), method 2). In brackets, for 2PL
+items with impact: the highest Type I error of the items with the lowest slope (0.7) or the
+highest slope (1.4), over the three group sizes. For methods 4–9 and 11 this maximum is on the
+low-slope items at 400 + 100; for methods 12 and 13 it is on the high-slope items at 400 + 100, and
+for method 3 on the high-slope items at 150 + 150.
+Ratings use the registered tolerance band of .035–.065 (protocol §6, rules E1(d), E2(c) and
+E2(e)):
+- **✅ recommended:** Type I error within .035–.065 over all ten items, not above .065 on the items
+  with the lowest or highest slopes, and power at least .70 of the benchmark's.
+- **⚠️ partly:** one problem. Either the Type I error is outside .035–.065 over all ten items
+  (above: liberal; below: conservative) or above .065 on the items with the lowest or highest
+  slopes, or the power is under .70 of the benchmark's.
+- **❌ not recommended:** Type I error above .065 together with power under .70 of the
+  benchmark's.
+
+Method 11 (2PL IRT LRT) ran 100 replications per condition; all other methods ran 300. The Monte
+Carlo standard error (MCSE) of a single Type I rate over all 10 items is about .004 (about .007 for
+method 11). On the low-slope items at 400 + 100 with impact it is about .009 for Mantel–Haenszel and
+M-SP and .016 for method 11. So .066, .068 and .077 are within one MCSE of the band's edge.
+
+Further notes:
+- The Rasch tree's relative power rises with sample size and with the size of the DIF. For DIF of
+  0.5 logits it is .22–.28 at 50 per group, .36–.41 at 100, .43–.50 at 150 and .60–.69 at 250. For
+  DIF of 0.8 logits it is .36–.39 at 50 per group, .58–.67 at 250 + 50 (n_eq 83), .66–.69 at 100,
+  .81–.87 at n_eq 150–160 and .97 at 250.
+- Unequal group sizes (250 + 50, 400 + 100) give the same ratings. Their power follows n_eq
+  (finding 5).
+- Benchmarks (methods 1 and 2) and the bundle test (10) are not rated.
+- **These ratings are exploratory and are not a registered test.** The registered hypotheses
+  (E1–E3), their decision rules and verdicts are in §2.6 and Table 8.
+- # = method number (Table 2). 2PL = two-parameter logistic; IRT = item response theory; CML =
+  conditional maximum likelihood; LRT = likelihood-ratio test; MIMIC = multiple indicators, multiple
+  causes; BROCA-DIF, a Bayesian probit model (Wang, Diemer & Maier, 2013).
+
+**Finding 1: A difference in mean ability between groups (impact) is what separates the
+methods.**
+- Without impact, all rated methods except the Rasch tree (more cautious) and the ungated
+  anchortest (up to .073) keep their Type I error near .05.
+- With an impact of 0.5 SD, three methods do not: MIMIC, baseline specification; logistic regression,
+  purified; and BROCA-DIF (exploratory). Their Type I error
+  rises to .08–.60, and their power falls to about 40% of the benchmark's (about 20% for the baseline
+  MIMIC).
+- Logistic regression and BROCA-DIF compare groups at the same observed rest score, which under
+  impact understates the gap in true ability. The baseline MIMIC has no group effect on the factor,
+  so it assumes equal mean ability.
+
+**Finding 2: Four methods are safe with Rasch items and with 2PL items without impact:**
+- Mantel–Haenszel, purified;
+- MIMIC with scale purification (M-SP);
+- 2PL IRT LRT, purified (mirt);
+- CML LRT, purified.
+
+In these conditions, averaged over the 10 items, they keep Type I error within the registered band
+of .035–.065. When slopes differ under impact, Mantel–Haenszel (.066) and M-SP (.068) stay at the
+edge of the band on the low-slope items at 400 + 100, the 2PL IRT LRT slightly above it (.077), and
+the CML LRT well above it (.108) (finding 3). They reach 75–86% of the benchmark's power. None
+consistently beats the others. The 2PL IRT LRT brings no gain even when the items follow the 2PL
+model.
+
+**Finding 3: Unequal item slopes combined with impact create false DIF for Rasch-based tests.**
+- On the low-slope items (slope 0.7) at 400 + 100 with impact, the purified CML LRT reaches .108.
+- Mantel–Haenszel (.066) and M-SP (.068) stay at the edge of the band, within Monte Carlo error of
+  it (MCSE about .009). The 2PL IRT LRT reaches .077 (100 replications; MCSE about .016, so within
+  Monte Carlo error of the band).
+- On the six extreme-slope items pooled (slopes 0.7 and 1.4; the registered E2 quantity), the CML
+  LRT reaches .084 and Mantel–Haenszel .056 at 400 + 100.
+- When slopes may differ and groups differ in ability, use Mantel–Haenszel, M-SP or the 2PL IRT
+  LRT.
+
+**Finding 4: The Rasch tree is the most cautious method.** It tests items only after its global
+test splits, and under unequal slopes with impact that global test splits too often (up to .11).
+Its item flags stay cautious: over all ten items in the conditions without DIF, it flags at most
+.022 of the items (single items up to .037, within Monte Carlo error), against about .05 for the
+four methods above. At 50 per group, with one-way DIF, it has 36–60% of Mantel–Haenszel's power
+(41–73% with mixed DIF). With DIF of 0.8 logits it matches the purified methods' power from about
+150 per group. With Rasch items, its power is .65–.68 against .66–.72 for Mantel–Haenszel at
+150–160 per group, and .91–.93 against .90–.91 at 250.
+
+**Finding 5: Power is set by the harmonic-mean group size, n_eq = 2/(1/n_R + 1/n_F).**
+- Unequal groups behave like equal groups of size n_eq: 250 + 50 behaves like 83 + 83, and
+  400 + 100 like 160 + 160.
+- The exact power formula predicts the simulated power of the clean-anchor test: for example .531
+  against .529 observed at 250 + 50.
+- A large reference group cannot make up for a small focal group.
+
+The detailed results in §3.1–§3.5 are organized by finding (Siepe et al., 2024): group sizes and
+power, unequal discrimination, matching on the rest score, the 2PL IRT test and the DIF estimates.
+Table 8 gives the verdicts on the hypotheses: E1 and E3 were supported. E2 was not supported with
+the registered predictions and was partly supported with the corrected ones.
 
 ### 3.1 Power is set by n_eq, and unequal groups behave like their harmonic mean
 
-**The exact power analysis predicts simulated power (aim 3; Table 5).** Every pooled quantity in
-Table 5 is within 1.4 MCSE of its exact value.
+**The exact power analysis predicts simulated power (aim 3; Table 6).** Every pooled quantity in
+Table 6 is within 1.4 MCSE of its exact value.
 
-**Unequal groups (E1; Figure 1, Table 4).** The clean-anchor benchmark reached .529 at 250 + 50 and
+**Unequal groups (E1; Figure 1, Table 5).** The clean-anchor benchmark reached .529 at 250 + 50 and
 .794 at 400 + 100, against exact values of .531 and .803. The purified CML LRT, purified MH and
 M-SP reached .422, .398 and .410 at 250 + 50 and .673, .659 and .660 at 400 + 100. Each is within
 .05 of its balanced power at the same n_eq. Moving from 250 + 50 to 150 + 150 raised their power by
@@ -318,12 +426,12 @@ high-slope items and +0.057 to +0.059 for the low-slope items, and its Type I er
 extreme-slope items is .056, .053 and .056 at the three sizes (`mh_population.csv`), against .052,
 .047 and .056 simulated.
 
-**M-SP and the 2PL IRT test (Table 4).** M-SP held the level in all six 2PL conditions without DIF
+**M-SP and the 2PL IRT test (Table 5).** M-SP held the level in all six 2PL conditions without DIF
 (.042–.054). The 2PL IRT LRT, which models the slopes, had a Type I error of .044 and .050 in two of
 the three 2PL conditions with impact and .068 in the third (400 + 100; 100 replications), the same
 as the purified CML LRT there.
 
-**The Rasch tree (E3; Table 4).** Without DIF, the tree split in .090, .067 and .110 of
+**The Rasch tree (E3; Table 5).** Without DIF, the tree split in .090, .067 and .110 of
 replications at μ = 0.5 (exact .092, .072 and .095) and in .037–.047 at μ = 0. A split under unequal
 slopes and impact is not evidence of DIF.
 
@@ -338,20 +446,20 @@ DIF: three sizes, two levels of impact), and the high-slope items' was below it 
 
 ### 3.3 Rest-score matching fails under impact but is near the benchmark without it
 
-**Without impact (Tables 3 and 6).** Logistic regression held the level when the groups had equal
+**Without impact (Tables 4 and 7).** Logistic regression held the level when the groups had equal
 means (.043–.058), and its power was close to the benchmark's. Its high power is genuine: in the same
 one-way conditions its clean-item Type I error (.051–.066) was no higher than the purified CML LRT's
 (.057–.085) or MH's (.055–.083) (`results/power_extension/summary_s3/s3_checks.txt`, item 5). It
 and BROCA-DIF also give the clean items less bias than the purified CML LRT and MH (about −.10 at
 50 per group and −.03 at 150).
 
-**Under impact (Tables 3, 4 and 6; Figures 1, 2 and 4).** With impact of 0.5 SD, logistic regression
+**Under impact (Tables 4, 5 and 7; Figures 1, 2 and 4).** With impact of 0.5 SD, logistic regression
 did not hold the level: .081–.229 in Block A and .093–.161 in Block B, with Rasch or 2PL items alike.
-Its power for one-way DIF fell to .23–.37, from .50–.82 without impact (Table 4). Logistic
+Its power for one-way DIF fell to .23–.37, from .50–.82 without impact (Table 5). Logistic
 regression and BROCA-DIF biased every item by about −0.35 to −0.41 logits, and the bias did not
 shrink with n. Their coverage fell from .87–.89 at 50 per group to .50 at 250. This bias explains
 their inflated Type I error and their lost power when one-way DIF favours the lower-scoring focal
-group. MIMIC without impact path biased the clean items under impact, as P0 found. Its bias was
+group. The baseline MIMIC biased the clean items under impact, as P0 found. Its bias was
 constant at about −.26 latent units across n, and its coverage fell from .83 at 50 per group to .37
 at 250 (Figure 4), the same pattern as logistic regression's.
 
@@ -395,7 +503,7 @@ which tends to 0 as n grows. Population values come from the 2¹⁰ response pat
   −.244). With one-way DIF of 0.8 on i1, i5 and i10, the DIF items in the matching score raise the
   focal group's score. This adds to the bias: δ\* is −.33 with the full rest score and −.21 with the
   clean anchor, against a simulated −.35 to −.41.
-- *MIMIC without impact path (method 3).* The model is y\*_j = λ_j f + β_j x + ε_j with all ten
+- *MIMIC, baseline specification (method 3).* The model is y\*_j = λ_j f + β_j x + ε_j with all ten
   β_j free and f uncorrelated with x, which assumes the groups have the same mean on f. The data have
   y\*_j ≈ λ_j θ_w − μ λ_j x, with θ_w the within-group ability. The model fits these data exactly,
   with f = θ_w and β_j = −μ λ_j: it assigns the impact to every item, in proportion to its loading.
@@ -408,7 +516,7 @@ which tends to 0 as n grows. Population values come from the 2¹⁰ response pat
   at 50 per group and .41–.42 at 250, against .83 and .37–.40 simulated. M-SP adds the regression of
   f on x and frees only the flagged items, so its bias shrinks with n.
 
-Matching on the rest score, and MIMIC without the impact path, therefore carry a bias that does not
+Matching on the rest score, and the baseline MIMIC, therefore carry a bias that does not
 depend on n. Under impact these methods cannot be compared with the others at face value.
 
 ### 3.4 The 2PL IRT test offers no gain over M-SP or MH
@@ -417,9 +525,9 @@ The 2PL IRT LRT (`mirt`, 100 replications) had a Type I error of .037–.068 wit
 .068, was in the 2PL 400 + 100 condition with impact, the condition in which the purified CML LRT
 also had .068. Its power was close to that of the purified CML LRT, M-SP and MH: .23 / .48 / .64 /
 .86 at 50–250 per group, against .24 / .48 / .68 / .90 for M-SP and .21 / .50 / .67 / .90 for MH
-(Table 3). Its DIF estimates behave like theirs (§3.5).
+(Table 4). Its DIF estimates behave like theirs (§3.5).
 
-### 3.5 DIF estimates (aim 4; Table 6, Figure 4)
+### 3.5 DIF estimates (aim 4; Table 7, Figure 4)
 
 All performance measures of the protocol are reported here, not only those that favour a method
 (Siepe et al., 2024, recommendation 6).
@@ -431,28 +539,28 @@ All performance measures of the protocol are reported here, not only those that 
 - The robust anchors have more bias (−.10 to −.14) but coverage of .92–.95. anchortest's coverage
   is lower (.867–.902).
 - M-SP's clean-item bias shrinks with n, from −.10 to −.02, and its coverage is .91–.94.
-- Logistic regression, BROCA-DIF and MIMIC without impact path are biased under impact by a constant
+- Logistic regression, BROCA-DIF and the baseline MIMIC are biased under impact by a constant
   amount (§3.3).
 - With 50 focal examinees a few fits are degenerate (|estimate| > 5: 8 for `mirt`, 7 for the
   robust-anchor CML tests (6 with 3 anchor items, 1 with 5); MH 2 missing). Their medians and median
   absolute deviations (MADs) are in `aim4_robust_nF50.csv`.
 
-**Table 3**
+**Table 4**
 
 *Type I Error and Power of P0's and the Added Methods in P0's 40 Conditions (Block A: Rasch Items, Equal Groups)*
 
 | Method | Type I, no DIF, μ = 0 (n = 50–250) | Type I, no DIF, μ = 0.5 (n = 50–250) | Power, one-way 0.8, μ = 0: n = 50 / 100 / 150 / 250 |
 |---|---|---|---|
 | Benchmark: θ known | .048–.056 | .048–.054 | .38 / .71 / .83 / .96 |
-| Benchmark: CML LRT, clean anchor | .052–.059 | .049–.055 | .34 / .64 / .80 / .94 |
-| MIMIC without impact path | .046–.056 | .167–.603 | .32 / .62 / .78 / .93 |
-| MIMIC, scale purification (M-SP) | .050–.059 | .053–.057 | .24 / .48 / .68 / .90 |
+| CML LRT, true clean anchor (benchmark) | .052–.059 | .049–.055 | .34 / .64 / .80 / .94 |
+| MIMIC, baseline specification | .046–.056 | .167–.603 | .32 / .62 / .78 / .93 |
+| MIMIC with scale purification (M-SP) | .050–.059 | .053–.057 | .24 / .48 / .68 / .90 |
 | Mantel–Haenszel, purified | .044–.055 | .047–.053 | .21 / .50 / .67 / .90 |
 | CML LRT, purified | .046–.054 | .048–.051 | .24 / .49 / .69 / .90 |
-| CML LRT, robust anchor (5 items) | .041–.051 | .034–.044 | .21 / .45 / .64 / .88 |
-| CML LRT, robust anchor (3 items) | .028–.037 | .027–.033 | .18 / .38 / .55 / .81 |
-| Rasch tree (gate) + anchortest | .010–.015 | .009–.013 | .12 / .44 / .66 / .91 |
-| anchortest, no gate | .064–.073 | .062–.066 | .27 / .52 / .71 / .92 |
+| CML LRT, robust anchor (k = 5) | .041–.051 | .034–.044 | .21 / .45 / .64 / .88 |
+| CML LRT, robust anchor (k = 3) | .028–.037 | .027–.033 | .18 / .38 / .55 / .81 |
+| Rasch tree + anchortest | .010–.015 | .009–.013 | .12 / .44 / .66 / .91 |
+| anchortest without the tree's gate | .064–.073 | .062–.066 | .27 / .52 / .71 / .92 |
 | 2PL IRT LRT, purified (mirt)† | .044–.060 | .040–.058 | .23 / .48 / .64 / .86 |
 | Logistic regression, purified | .050–.058 | .081–.229 | .30 / .61 / .79 / .94 |
 | BROCA-DIF (exploratory) | .052–.061 | .086–.238 | .32 / .62 / .79 / .94 |
@@ -466,7 +574,7 @@ to .012 where it is inflated) and at most .023 for power. P0's methods (the firs
 on data sets 297 of 300 of which are P0's (§2.2). Methods are defined in Table 2.
 † 100 replications per condition (MCSE up to .035 for power).
 
-**Table 4**
+**Table 5**
 
 *Type I Error, Power and Rasch-Tree Splits by Group Sizes, Item Model and Impact*
 
@@ -510,7 +618,7 @@ error, at most .021 for power and .029 for splits). CML, MH = purified CML LRT a
 M-SP = MIMIC with scale purification; LR = purified logistic regression.
 † 2PL IRT LRT (`mirt`), purified; 100 replications per condition.
 
-**Table 5**
+**Table 6**
 
 *Exact Against Simulated Values for the Hypotheses' Predictions*
 
@@ -549,7 +657,7 @@ E1 rows: Rasch items, one-way DIF of 0.8 logits, power pooled over i1, i5 and i1
 ‡ For the artificial-DIF rows, the simulated value is the mean over the three items, the MCSE is the
 largest of the three items' MCSEs, and z is the range of the items' z values.
 
-**Table 6**
+**Table 7**
 
 *Bias, RMSE and Coverage of the DIF Estimates at 150 + 150 (Rasch Items, One-Way DIF of 0.8 Logits)*
 
@@ -557,27 +665,27 @@ largest of the three items' MCSEs, and z is the range of the items' z values.
 |---|---|---|---|---|---|---|
 | **Panel A: no impact (μ = 0)** |  |  |  |  |  |  |
 | Benchmark: θ known | .010 | .280 | .950 | −.007 | .272 | .943 |
-| Benchmark: CML LRT, clean anchor | .018 | .301 | .951 | .001 | .298 | .945 |
-| MIMIC without impact path | – | – | – | −.005 | .153 | .950 |
-| MIMIC, scale purification (M-SP) | – | – | – | −.051 | .165 | .912 |
+| CML LRT, true clean anchor (benchmark) | .018 | .301 | .951 | .001 | .298 | .945 |
+| MIMIC, baseline specification | – | – | – | −.005 | .153 | .950 |
+| MIMIC with scale purification (M-SP) | – | – | – | −.051 | .165 | .912 |
 | Mantel–Haenszel, purified | −.050 | .344 | .926 | −.100 | .330 | .919 |
 | CML LRT, purified | −.056 | .334 | .926 | −.095 | .321 | .917 |
-| CML LRT, robust anchor (5 items) | −.097 | .329 | .936 | −.111 | .317 | .932 |
-| CML LRT, robust anchor (3 items) | −.126 | .343 | .944 | −.139 | .322 | .945 |
-| anchortest, no gate | −.065 | .345 | .882 | −.104 | .318 | .898 |
+| CML LRT, robust anchor (k = 5) | −.097 | .329 | .936 | −.111 | .317 | .932 |
+| CML LRT, robust anchor (k = 3) | −.126 | .343 | .944 | −.139 | .322 | .945 |
+| anchortest without the tree's gate | −.065 | .345 | .882 | −.104 | .318 | .898 |
 | 2PL IRT LRT, purified (mirt)† | −.098 | .336 | .930 | −.117 | .334 | .920 |
 | Logistic regression, purified | −.063 | .286 | .929 | −.029 | .266 | .944 |
 | BROCA-DIF (exploratory) | −.045 | .286 | .930 | −.030 | .275 | .939 |
 | **Panel B: impact (μ = 0.5 SD)** |  |  |  |  |  |  |
 | Benchmark: θ known | −.005 | .265 | .949 | −.016 | .267 | .954 |
-| Benchmark: CML LRT, clean anchor | .011 | .290 | .954 | −.002 | .293 | .950 |
-| MIMIC without impact path | – | – | – | −.264 | .303 | .571 |
-| MIMIC, scale purification (M-SP) | – | – | – | −.048 | .162 | .923 |
+| CML LRT, true clean anchor (benchmark) | .011 | .290 | .954 | −.002 | .293 | .950 |
+| MIMIC, baseline specification | – | – | – | −.264 | .303 | .571 |
+| MIMIC with scale purification (M-SP) | – | – | – | −.048 | .162 | .923 |
 | Mantel–Haenszel, purified | −.038 | .346 | .922 | −.079 | .317 | .931 |
 | CML LRT, purified | −.040 | .325 | .922 | −.072 | .308 | .931 |
-| CML LRT, robust anchor (5 items) | −.097 | .321 | .924 | −.106 | .311 | .935 |
-| CML LRT, robust anchor (3 items) | −.127 | .335 | .929 | −.137 | .316 | .949 |
-| anchortest, no gate | −.063 | .337 | .867 | −.095 | .314 | .902 |
+| CML LRT, robust anchor (k = 5) | −.097 | .321 | .924 | −.106 | .311 | .935 |
+| CML LRT, robust anchor (k = 3) | −.127 | .335 | .929 | −.137 | .316 | .949 |
+| anchortest without the tree's gate | −.063 | .337 | .867 | −.095 | .314 | .902 |
 | 2PL IRT LRT, purified (mirt)† | −.057 | .378 | .913 | −.080 | .317 | .936 |
 | Logistic regression, purified | −.386 | .477 | .661 | −.362 | .453 | .720 |
 | BROCA-DIF (exploratory) | −.374 | .471 | .682 | −.372 | .466 | .714 |
@@ -589,10 +697,10 @@ the other seven (true δ = 0). Coverage = proportion of 95% intervals (estimate 
 BROCA-DIF: posterior interval) that contain the true value. MIMIC estimates on its own latent scale,
 so only its clean items are summarized. The Rasch tree has no estimate of its own. 300 replications
 (MCSE at most .015 for bias and .018 for coverage); † 100 replications, with method 11's estimates
-and SEs from the corrected rerun (deviation (e), Table 8). Every condition is in `aim4_pooled.csv`;
+and SEs from the corrected rerun (deviation (e), Table 9). Every condition is in `aim4_pooled.csv`;
 Figure 4 shows the clean items by group size.
 
-**Table 7**
+**Table 8**
 
 *Verdicts on the Hypotheses (`hypotheses_verdicts.csv`)*
 
@@ -646,7 +754,7 @@ rule (a)'s target: the exact Type I error of the CML LRT with all other items as
 .064 and .078); rule (a) applies it, ± .03, to the purified CML LRT and the purified MH. The Rasch
 tree (method 8, purple +) flags items only after the tree splits, so its Type I error is low.
 BROCA-DIF (method 13, exploratory; green ×) tracks logistic regression in every condition: both
-match on the rest score, and both are inflated under impact. MIMIC without impact path (method 3)
+match on the rest score, and both are inflated under impact. MIMIC, baseline specification (method 3),
 is left out: under impact its Type I error by slope group is .143–.594, above the axis
 (`rates_slope_2pl.csv`). μ = impact in SD units (the focal group is lower).
 
@@ -674,27 +782,27 @@ rest score (Table 2, methods 12 and 13).
 groups, one-way DIF of 0.8 logits on i1, i5 and i10. Values are pooled over the seven clean items
 (true DIF 0). Coverage is that of the estimate ± 1.96 SE; for BROCA-DIF it is the 95% posterior
 interval. Bars are ±2 MCSE (300 replications; 100 for `mirt`, whose estimates and SEs come from the
-corrected rerun; deviation (e), Table 8). Reference lines are at 0 and .95. The two MIMIC methods
+corrected rerun; deviation (e), Table 9). Reference lines are at 0 and .95. The two MIMIC methods
 (dashed lines) estimate on the model's latent scale, so their bias is in latent units rather than
 logits: compare its sign and trend, not its size. Their coverage compares directly. Points are dodged
 horizontally for legibility.
 
 ### 3.6 Deviations from the registered protocol
 
-The full run used the registered run script (`R/14_extension_run.R`) and seeds. Table 8 lists the
+The full run used the registered run script (`R/14_extension_run.R`) and seeds. Table 9 lists the
 deviations from the registered protocol; the full record, with the commit or file behind each, is
 in the deviations supplement (`papers/p1/report/supplement_deviations.md`, §2). None changed a data set or a
 two-sided test decision of the primary run, and the registered results are reported alongside every
 corrected one. The prediction error (a) was disclosed in an update to the OSF registration (made
 25 November 2026, approved by 2 December 2026; `docs/protocols/p1_osf_update_2026-11-25.md`).
 
-**Table 8**
+**Table 9**
 
 *Deviations From the Registered Protocol*
 
 | Deviation | When found | Why | Effect on results |
 |---|---|---|---|
-| (a) The prediction script (R/13) put the focal group at N(+μ, 1), not N(−μ, 1) | 22 November, after the full run, while the summary script was piloted | Coding error | None on data or rates. E2's predicted artificial DIF changes sign; E2 is evaluated with both predictions (Table 7) |
+| (a) The prediction script (R/13) put the focal group at N(+μ, 1), not N(−μ, 1) | 22 November, after the full run, while the summary script was piloted | Coding error | None on data or rates. E2's predicted artificial DIF changes sign; E2 is evaluated with both predictions (Table 8) |
 | (b) E2 rule (a) applies the CML LRT's targets to MH | 24 November, when MH's own population values were computed | MH's expected Type I error (.053–.056) is below rule (a)'s .065 | None on data or rates. MH's failure of rule (a) is reported as registered; the rule was not changed |
 | (c) Block A reuses 11,880 of P0's 12,000 data sets | 22 November, before the full run; the registered seeds were kept | The registered seeds are P0's shifted by three replications | None on data or rates. Block A is a check of the code, not an independent replication; never pooled with P0 |
 | (d) Method 11 (`mirt`): 100 replications; a second, 300-replication run | 23 November (timing pilot); second run 4–5 December, after rates were read | Protocol §7's 48-hour rule; the second run is a sensitivity analysis | None on rates: all 60,000 two-sided decisions in replications 1–100 agree. The 100-replication run is primary |
@@ -708,13 +816,13 @@ corrected one. The prediction error (a) was disclosed in an update to the OSF re
 
 The simulation shows that the power of item-level DIF tests is a property of the design that can be
 computed in advance. The exact power analysis, computed before any data were generated, predicted
-the simulated power: every pooled quantity in Table 5 was within 1.4 MCSE of its exact value. Three
+the simulated power: every pooled quantity in Table 6 was within 1.4 MCSE of its exact value. Three
 conditions common in practice qualify P0's conclusions.
 - *Unequal groups (E1, supported).* The purified CML LRT, purified MH and M-SP behaved like
   balanced groups of the same effective size. At 250 + 50 their power was .398–.422, and moving to
   150 + 150 raised it by .265–.274. An unbalanced design should be sized with n_eq, not with the
   total n.
-- *Unequal discrimination with impact (E2; Table 7).* The purified CML LRT showed artificial DIF of
+- *Unequal discrimination with impact (E2; Table 8).* The purified CML LRT showed artificial DIF of
   −0.132 to −0.140 logits for the high-slope items and +0.140 to +0.155 for the low-slope items, with
   Type I error of .072, .059 and .084 at μ = 0.5. MH's artificial DIF was about half as large, as its
   own population values predict, so its Type I error stayed near nominal (.047–.056). M-SP held the
@@ -723,7 +831,7 @@ conditions common in practice qualify P0's conclusions.
   μ = 0.5, against .037–.047 at μ = 0. A split under unequal slopes and impact is not evidence of DIF.
 - *Matching on the rest score fails under impact.* With a 0.5 SD difference in group means,
   logistic regression and BROCA-DIF had Type I error up to .229 and .238 and biased every item by
-  about −0.35 to −0.41 logits. MIMIC without the impact path had Type I error up to .603 and a bias of
+  about −0.35 to −0.41 logits. The baseline MIMIC had Type I error up to .603 and a bias of
   about −.26 latent units. In all three the bias is constant in n, so coverage falls as n grows (to
   .50 and .37 at 250 per group). Given the rest score, expected ability regresses toward the group
   mean, while the total score, sufficient under the Rasch model, leaves no group effect (δ\* = −.002
@@ -745,9 +853,9 @@ conditions common in practice qualify P0's conclusions.
 The power of item-level DIF tests for binary items follows from the design. Unequal groups cost
 power as their effective size predicts (E1). Unequal slopes combined with impact create artificial
 DIF in Rasch-based tests, about ±0.14 logits in the CML LRT and half that in MH, while M-SP holds
-the level (E2; Table 7), and the Rasch tree splits without DIF in up to 11% of replications (E3).
-Methods that match on the rest score (logistic regression, BROCA-DIF) and MIMIC without the impact
-path have a constant bias under impact, so their coverage falls as n grows.
+the level (E2; Table 8), and the Rasch tree splits without DIF in up to 11% of replications (E3).
+Methods that match on the rest score (logistic regression, BROCA-DIF) and the baseline
+MIMIC have a constant bias under impact, so their coverage falls as n grows.
 
 ## Data and code availability
 
@@ -761,7 +869,8 @@ every result are listed in the deviations supplement, §1. Tables are generated 
 (Rosseel, 2012), psychotree 0.16-0 and psychotools 0.7-3 (Strobl et al., 2015; Kopf et al., 2015).
 Method 11 ran in R 4.5.1 (R Core Team, 2025) with mirt 1.48 (Chalmers, 2012) on the author's laptop
 (Windows 11); its corrected rerun used R 4.3.3 with mirt 1.48. Figures use ggplot2 3.4.4 (Wickham,
-2016). Full `sessionInfo()` outputs are in `results/power_extension/` and `papers/p1/results/`.
+2016); Figures 1, 2 and 4 were re-rendered with the method names of this version in R 4.5.1 with
+ggplot2 4.0.3. Full `sessionInfo()` outputs are in `results/power_extension/` and `papers/p1/results/`.
 
 ## AI assistance
 

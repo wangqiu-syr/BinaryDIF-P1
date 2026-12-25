@@ -25,3 +25,6 @@ results/power_extension/m11_aprime/fits_m11_aprime.csv
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local Markdown preview
+README.html

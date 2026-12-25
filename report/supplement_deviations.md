@@ -2,7 +2,7 @@
 
 Supplement to *Power analysis for DIF detection with binary items* (P1; `report/report.md`). The
 NSDUH 2023 application that version 2 also contained is now a separate study (P2.1), with its own
-report and supplement. The report's §3.6 summarizes the deviations in one table (Table 8);
+report and supplement. The report's §3.6 summarizes the deviations in one table (Table 9);
 this supplement gives the full record (§1–§2) and the status of every cited source (§3). Its text
 was moved from the report on 2026-12-09 and revised for version 2 on 2026-12-10, unchanged in
 substance. Section, table and equation references are to the report (version 2). In version 1
@@ -70,11 +70,11 @@ were recomputed (`predictions_corrected.csv`). Only E2 at μ = 0.5 changes: the 
 changes sign, so that the high-slope items are harder for the focal group and the low-slope items
 easier. No data set, rate or estimate changed. E2 is evaluated twice. As registered, it is not
 supported, because rule (b) fails for both tests. With the corrected predictions, a deviation, it
-is partly supported (Table 7). The registered verdict is not replaced. A dated note
+is partly supported (Table 8). The registered verdict is not replaced. A dated note
 (`docs/protocols/p1_osf_note_2026-11-22.md`) was committed on 22 November, while the registration
 was pending, and its content was added to the registration as an OSF update (made 25 November,
 approved by 2 December; `docs/protocols/p1_osf_update_2026-11-25.md` and
-`docs/protocols/prereg_evidence.md`). Both verdicts are in the report's Table 7.
+`docs/protocols/prereg_evidence.md`). Both verdicts are in the report's Table 8.
 
 **(b) E2 rule (a) applies the CML LRT's targets to MH.** Rule (a) requires the purified MH's Type I
 error for the six extreme-slope items to lie within ±.03 of the CML LRT's predictions and above
@@ -119,7 +119,7 @@ the clean items have δ = 0. Replications 1–100 of all 60 conditions were reru
 purification (`R/18_method11_aprime.R`). A guard compared every rerun replication with the
 earlier run: statistics, p-values and flags were identical in 6,000 of 6,000 replications, and the
 60,000 two-sided decisions match the laptop's (`results/power_extension/m11_aprime/guard_run.txt`).
-Method 11's aim 4 results (Table 6, Figure 4, `aim4_pooled.csv`) and its one-sided statistics
+Method 11's aim 4 results (Table 7, Figure 4, `aim4_pooled.csv`) and its one-sided statistics
 come from this rerun alone. Six one-sided decisions changed; no two-sided decision changed.
 - *Platform.* The rerun ran in the cloud (the author's decision, 6 December), and its guard was
   against the cloud run's replications 1–100. Method 11's corrected estimates therefore come from
