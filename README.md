@@ -1,12 +1,16 @@
 # When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales
 
-[![OSF registration](https://img.shields.io/badge/OSF-registered-blue)](https://osf.io/35nvh/) [![Code: MIT](https://img.shields.io/badge/code-MIT-green)](LICENSE) [![Paper: CC BY 4.0](https://img.shields.io/badge/paper-CC%20BY%204.0-lightgrey)](LICENSE-report)
+[![R 4.3.3 and 4.5.1](https://img.shields.io/badge/R-4.3.3_%7C_4.5.1-276DC3?logo=r&logoColor=white)](#computational-requirements) [![Study design: ADEMP](https://img.shields.io/badge/study_design-ADEMP-5B3A8C)](papers/p1/protocol/p1_simulation_ADEMP.md) [![Registered on OSF](https://img.shields.io/badge/OSF-registered-1F78B4)](https://osf.io/35nvh/) [![Code license: MIT](https://img.shields.io/badge/code-MIT-2E7D32)](LICENSE) [![Paper license: CC BY 4.0](https://img.shields.io/badge/paper-CC_BY_4.0-A0522D)](LICENSE-report)
 
 [Qiu Wang](https://orcid.org/0000-0003-1635-8050), Syracuse University · Version 1.0.0 · December 2026 · DOI: to be assigned at the first release
 
 **[Read the paper](report/paper.pdf)** · **[Supplement](report/supplement.pdf)** · [Registration](https://osf.io/35nvh/)
 
-An item shows *differential item functioning* (DIF) when people with the same ability, but from different groups, have different chances of endorsing it. This study compares 13 methods for finding DIF in scales of ten yes/no items, when one group is small and the groups may also differ in mean ability (*impact*). This repository holds the paper, the code and the results behind its numbers.
+An item shows *differential item functioning* (DIF) when people with the same ability, but from different groups, have different chances of endorsing it. This study compares 13 methods for finding DIF in scales of ten yes/no items, when one group is small and the groups may also differ in mean ability (*impact*).
+
+- **What is here:** the paper, its supplement, the R code and the stored results behind every table and figure.
+- **R code from the earlier study:** the data generation and most of the methods use the code of [dif-power-binary-items](https://github.com/wangqiu-syr/dif-power-binary-items) ([Wang, 2026b](https://doi.org/10.5281/zenodo.24447164)), copied unchanged: [`R/functions.R`](R/functions.R), [`R/power/pilot_methods.R`](R/power/pilot_methods.R) and [`R/power/study_methods.R`](R/power/study_methods.R). The report of that study is [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y).
+- **New R code in this study:** the added methods and the power calculations ([`R/power/`](R/power/)), the simulation ([`R/14_extension_run.R`](R/14_extension_run.R)), and the scripts for the tables and figures ([`R/paper/`](R/paper/)).
 
 ## Key findings
 
@@ -43,7 +47,7 @@ All other comparisons are exploratory. The signs in one rule of Hypothesis 2 wer
 
 ## Study design
 
-The simulation has 60 conditions with 300 replications each (100 for the 2PL likelihood ratio test). Forty conditions (Block A) repeat the design of Wang (2026a) and share nearly all its data sets, and 20 conditions with unequal groups or unequal slopes (Block B) are new. All data are simulated.
+The simulation has 60 conditions with 300 replications each (100 for the 2PL likelihood ratio test). Forty conditions (Block A) repeat the design of [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y) and share nearly all its data sets, and 20 conditions with unequal groups or unequal slopes (Block B) are new. All data are simulated.
 
 ![What DIF is, what impact is, and four challenges in testing for DIF](results/paper/figures/figure1.png)
 
@@ -74,7 +78,7 @@ Rscript tests/test_extension.R
 ```
 
 <details>
-<summary><b>Run the full simulation</b></summary>
+<summary><b>Show the commands for the full simulation</b></summary>
 
 These commands overwrite the stored results, so work in a copy. Finished
 replications are skipped when a run is started again. The numbers are cores and replications.
@@ -97,8 +101,10 @@ The second run of method 11 cannot be repeated with the current code as it is. T
 
 </details>
 
+## Computational requirements
+
 <details>
-<summary><b>Software, seeds and run time</b></summary>
+<summary><b>Show software, seeds, run time and storage</b></summary>
 
 ### Software
 
@@ -144,14 +150,16 @@ Memory use was not recorded. The repository takes about 80 MB.
 ### What is not in this repository
 
 - **One file per replication** (the `runs` folders). The combined files hold the same results.
-- **`results/power_study/replications.rds`** of Wang (2026a). Only a check of the code (`x3` and
+- **`results/power_study/replications.rds`** of [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y). Only a check of the code (`x3` and
   `x3ext` in `R/14_extension_run.R`) reads it. It is in the archive of that study:
   https://doi.org/10.5281/zenodo.24447164.
 
 </details>
 
+## Tables and figures
+
 <details>
-<summary><b>Tables and figures, with their scripts</b></summary>
+<summary><b>Show each table and figure with its script</b></summary>
 
 Scripts are in `R/paper/`, tables in `results/paper/` and figures in `results/paper/figures/` (as
 .png and .pdf). Tables without a script describe the design or the methods.
@@ -188,8 +196,10 @@ The values plotted in Figures 2 to 6 are in `figure_values.csv`, and those in Fi
 
 </details>
 
+## Repository layout
+
 <details>
-<summary><b>Repository layout</b></summary>
+<summary><b>Show the files and folders</b></summary>
 
 | Path | Contents |
 |---|---|
@@ -199,10 +209,10 @@ The values plotted in Figures 2 to 6 are in `figure_values.csv`, and those in Fi
 | `R/15_extension_summary.R` | Error rates, power, bias, coverage and the rules of the hypotheses |
 | `R/16_method11.R` to `R/18_method11_aprime.R` | Method 11: second run, comparison of the two runs, corrected estimates |
 | `R/19_s2_summary_diff.R`, `R/20_s3_checks.R` | Checks of the summaries |
-| `R/functions.R`, `R/power/` | Data generation, the methods and the power calculations. `functions.R`, `pilot_methods.R` and `study_methods.R` are unchanged copies from Wang (2026b) |
+| `R/functions.R`, `R/power/` | Data generation, the methods and the power calculations. `functions.R`, `pilot_methods.R` and `study_methods.R` are unchanged copies from [Wang (2026b)](https://doi.org/10.5281/zenodo.24447164) |
 | `R/paper/` | Scripts for the tables and figures |
 | `results/power_extension/` | Stored results of the simulation, logs and session information. `summary/` has the rates and estimates with their MCSE |
-| `results/power_study/rates.csv` | Rates of Wang (2026a) |
+| `results/power_study/rates.csv` | Rates of [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y) |
 | `results/paper/` | Tables and figures of the paper |
 | `papers/p1/protocol/` | The registered protocol |
 | `docs/` | The records of the registration (`protocols/`) and the origin of each file (`provenance.md`) |
@@ -211,6 +221,10 @@ The values plotted in Figures 2 to 6 are in `figure_values.csv`, and those in Fi
 The registered predictions are in `results/power_extension/predictions.csv` and the corrected ones in `predictions_corrected.csv`. [`docs/provenance.md`](docs/provenance.md) says where each file comes from, and [`report/supplement_deviations.md`](report/supplement_deviations.md) is the full record of deviations.
 
 </details>
+
+## Related repository
+
+The earlier study, with equal groups and equal slopes: [dif-power-binary-items](https://github.com/wangqiu-syr/dif-power-binary-items) (code: [Wang, 2026b](https://doi.org/10.5281/zenodo.24447164); report: [Wang, 2026a](https://doi.org/10.31234/osf.io/57m9y)).
 
 ## How to cite
 
