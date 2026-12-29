@@ -1,8 +1,8 @@
 # When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · December 2026 · DOI: [10.5281/zenodo.25743229](https://doi.org/10.5281/zenodo.25743229)
+Qiu Wang (ORCID iD: https://orcid.org/0000-0003-1635-8050), Syracuse University · December 29, 2026
 
-Text and figures: CC BY 4.0. Code: MIT. How to reproduce every number: the README at https://github.com/wangqiu-syr/BinaryDIF-P1
+Registration: https://osf.io/35nvh/. Supplement, code and results: https://doi.org/10.5281/zenodo.25743229. Text and figures: CC BY 4.0.
 
 ## Abstract
 
@@ -549,7 +549,7 @@ With equal slopes and equal means, the harmonic mean described the power of the 
 
 ## Data and code availability
 
-The registered protocol is at https://osf.io/35nvh/. Code, saved summaries, session information and the record of deviations from the protocol are at https://github.com/wangqiu-syr/BinaryDIF-P1. The supplement (Sections S1 to S11) is a separate file in the same repository.
+The registered protocol is at https://osf.io/35nvh/. Code, saved summaries, session information and the record of deviations from the protocol are at https://github.com/wangqiu-syr/BinaryDIF-P1. The supplement (Sections S1 to S11) is a separate file in the same repository. The code, the results and the supplement are archived at https://doi.org/10.5281/zenodo.25743229.
 
 ## AI assistance
 
