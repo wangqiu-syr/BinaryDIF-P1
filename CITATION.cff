@@ -2,11 +2,18 @@ cff-version: 1.2.0
 message: "If you use this paper or its code, please cite it as below."
 type: software
 title: "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales"
-# date-released and doi are added at the first release.
-version: 1.0.0
+version: 1.0.1
+date-released: 2026-12-29
+doi: 10.5281/zenodo.25743229
 license: MIT
 repository-code: "https://github.com/wangqiu-syr/BinaryDIF-P1"
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25743229
+    description: "Zenodo, all versions (leads to the newest)"
+  - type: doi
+    value: 10.5281/zenodo.25743230
+    description: "Zenodo archive of version 1.0.0"
   - type: url
     value: "https://osf.io/35nvh/"
     description: "OSF registration of the simulation protocol and predictions (2026-11-21)"

@@ -1,6 +1,6 @@
 # When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.0 · December 2026 · DOI: to be assigned at the first release
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050) (Syracuse University) · Version 1.0.1 · December 2026 · DOI: [10.5281/zenodo.25743229](https://doi.org/10.5281/zenodo.25743229)
 
 Text and figures: CC BY 4.0. Code: MIT. How to reproduce every number: the README at https://github.com/wangqiu-syr/BinaryDIF-P1
 

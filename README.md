@@ -2,7 +2,7 @@
 
 [![R 4.3.3 and 4.5.1](https://img.shields.io/badge/R-4.3.3_%7C_4.5.1-276DC3?logo=r&logoColor=white)](#computational-requirements) [![Study design: ADEMP](https://img.shields.io/badge/study_design-ADEMP-5B3A8C)](papers/p1/protocol/p1_simulation_ADEMP.md) [![Registered on OSF](https://img.shields.io/badge/OSF-registered-1F78B4)](https://osf.io/35nvh/) [![Code license: MIT](https://img.shields.io/badge/code-MIT-2E7D32)](LICENSE) [![Paper license: CC BY 4.0](https://img.shields.io/badge/paper-CC_BY_4.0-A0522D)](LICENSE-report)
 
-[Qiu Wang](https://orcid.org/0000-0003-1635-8050), Syracuse University · Version 1.0.0 · December 2026 · DOI: to be assigned at the first release
+[Qiu Wang](https://orcid.org/0000-0003-1635-8050), Syracuse University · Version 1.0.1 · December 2026 · DOI: [10.5281/zenodo.25743229](https://doi.org/10.5281/zenodo.25743229)
 
 **[Read the paper](report/paper.pdf)** · **[Supplement](report/supplement.pdf)** · [Registration](https://osf.io/35nvh/)
 
@@ -229,10 +229,11 @@ The earlier study, with equal groups and equal slopes: [dif-power-binary-items](
 ## How to cite
 
 Wang, Q. (2026). *When groups differ in size and ability: A registered simulation of 13 methods for
-detecting DIF in short binary scales* (Version 1.0.0) [Computer software].
-https://github.com/wangqiu-syr/BinaryDIF-P1
+detecting DIF in short binary scales* (Version 1.0.1) [Computer software].
+Zenodo. https://doi.org/10.5281/zenodo.25743229
 
-A DOI will be added at the first release. Citation metadata: [`CITATION.cff`](CITATION.cff).
+This DOI stands for all versions and leads to the newest one. To cite version 1.0.0 only, use
+https://doi.org/10.5281/zenodo.25743230. Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## AI assistance
 

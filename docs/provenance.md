@@ -62,6 +62,9 @@ December 2026, for version 1.0.0:
   `results/power_extension/m11_platform_compare/s1_checks.txt`. The table below gives the hashes of
   these five files before this change. No code and no result changed.
 
+December 2026, for version 1.0.1: the DOI of the Zenodo archive was added to the title lines of the
+paper and the supplement, `README.md` and `CITATION.cff`. No code and no result changed.
+
 ## P0 files
 
 `R/functions.R`, `R/power/pilot_methods.R` and `R/power/study_methods.R` are frozen copies of P0
