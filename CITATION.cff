@@ -21,7 +21,7 @@ abstract: >-
   A registered simulation of 13 methods for detecting differential item functioning (DIF) in scales
   of ten binary items, in 60 conditions with groups that differ in size and in mean ability (impact).
   With equal slopes and equal means, two unequal designs had the power of balanced groups of the
-  harmonic-mean size, within the registered margins. When DIF favoured one group, methods that
+  harmonic-mean size, within the registered margins. When DIF favored one group, methods that
   searched for an anchor lost power and flagged more items without DIF. Impact combined with unequal
   slopes produced false DIF in tests that assume equal slopes, even with a known anchor. Under
   impact, three methods whose matching needs equal means had inflated Type I error. The signs in

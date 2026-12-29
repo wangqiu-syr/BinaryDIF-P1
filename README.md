@@ -15,7 +15,7 @@ An item shows *differential item functioning* (DIF) when people with the same ab
 ## Key findings
 
 - **The smaller group limits the power.** With equal slopes and equal means, groups of 250 and 50 had the power of two groups of 83, and groups of 400 and 100 had the power of two groups of 160 (the harmonic means).
-- **Not knowing which items are free of DIF costs power when DIF favours one group.** With equal slopes, equal means and DIF of 0.8 logits in three items, tests that remove flagged items from the anchor had 27% to 37% less power than a test with a known anchor at 50 per group, and 3% to 6% less at 250. When the DIF items favoured different groups, the cost was close to zero.
+- **Not knowing which items are free of DIF costs power when DIF favors one group.** With equal slopes, equal means and DIF of 0.8 logits in three items, tests that remove flagged items from the anchor had 27% to 37% less power than a test with a known anchor at 50 per group, and 3% to 6% less at 250. When the DIF items favored different groups, the cost was close to zero.
 - **Unequal slopes combined with impact create false DIF** in tests that assume equal slopes, even with a known anchor. Methods that estimate both the slopes and the difference in means showed little or none.
 - **Three methods work only when the groups have equal means:** the baseline MIMIC model, logistic regression on the rest score and BROCA-DIF. With equal slopes, no DIF in any item and an impact of 0.5 standard deviations, they flagged 8% to 60% of the items.
 
@@ -24,7 +24,7 @@ An item shows *differential item functioning* (DIF) when people with the same ab
 These steps are for a short binary scale and two groups. Section 4.5 of the [paper](report/paper.pdf) gives the full version and its limits.
 
 1. **Plan** with the harmonic mean of the two group sizes, and add new respondents to the smaller group first.
-2. **Treat this power as an upper limit** when DIF may favour one group, because it assumes a known anchor.
+2. **Treat this power as an upper limit** when DIF may favor one group, because it assumes a known anchor.
 3. **Look for items without DIF** in outside evidence, such as item content or earlier studies, before searching for an anchor in the same data. This step was not tested in the study.
 4. **Allow for unequal means and slopes.** When both may differ, use a method that estimates both, such as M-SP or the 2PL likelihood ratio test.
 5. **Treat a flag as a reason to examine the item,** and not as proof of DIF.

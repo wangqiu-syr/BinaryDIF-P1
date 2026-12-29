@@ -168,7 +168,7 @@ tests. At μ = 0, rule (d) would fail for both (CML .045 against .050; MH .044 a
 leaves both E2 verdicts as they are: neither test meets every rule in either evaluation, and
 "partly supported" rests on rules (a) and (b).
 
-**(h) The registered process.** No study data were analysed before the registration of
+**(h) The registered process.** No study data were analyzed before the registration of
 21 November. The full run used the registered script and seeds. Problems found after the run were
 disclosed in the OSF update (deviation (a)) and in this section, and the registered results are
 reported alongside every corrected one.
