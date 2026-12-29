@@ -6,5 +6,7 @@ docs/protocols/p1_osf_note_2026-11-22.md text eol=lf
 papers/p1/protocol/p1_simulation_ADEMP.md text eol=lf
 results/power_extension/predictions.csv text eol=lf
 
-# Keep the manuscript out of the Zenodo archive (GitHub release zip): preprint first, then Zenodo
-report/ export-ignore
+# Zenodo archive (GitHub release zip): the supplement is included, and the rest of report/ stays out
+# (preprint first, then Zenodo)
+report/* export-ignore
+report/supplement.pdf -export-ignore

@@ -2,8 +2,8 @@
 ## 18_method11_aprime.R
 ## P1 S2: the A' rerun of method 11 (2PL multiple-group IRT likelihood-ratio test, purified anchor),
 ## replications 1-100 of all 60 cells. Specification, written and committed before any run on study
-## seeds: results/power_extension/m11_aprime/2026-12-06_aprime_specification.md (consensus
-## from_code/2026-12-06_p1-review-consensus.md, section 7; decisions 2, 7, 8).
+## seeds: results/power_extension/m11_aprime/2026-12-06_aprime_specification.md (after an
+## internal review; decisions 2, 7, 8).
 ##
 ## Code base: main's method 11 code (R/power/extension_methods.R, irt2pl_lr_one() and
 ## irt2pl_purified_est(); the code behind aded6fc, cache c59619b). It is not edited; this file

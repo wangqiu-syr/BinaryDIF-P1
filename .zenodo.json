@@ -1,8 +1,8 @@
 {
-  "title": "When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact",
+  "title": "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales",
   "upload_type": "software",
-  "version": "0.2.0",
-  "description": "<p>DRAFT. A simulation registered on OSF (https://osf.io/35nvh/; 60 conditions x 300 replications) of item-level differential item functioning (DIF) tests for binary items with unequal groups, unequal discrimination and impact, with the code and results behind every number in its report.</p><p>An exact power analysis, computed before any data were generated, predicted the simulated power. Unequal slopes combined with impact create artificial DIF in Rasch-based tests; methods that match on the rest score are biased under impact. Code: MIT.</p>",
+  "version": "1.0.0",
+  "description": "<p>Code and results of a simulation registered on OSF (https://osf.io/35nvh/). It compares 13 methods for detecting differential item functioning (DIF) in scales of ten binary items, in 60 conditions with groups that differ in size and in mean ability (impact).</p><p>With equal slopes and equal means, two unequal designs had the power of balanced groups of the harmonic-mean size, within the registered margins. When DIF favoured one group, methods that searched for an anchor lost power and flagged more items without DIF. Impact combined with unequal slopes produced false DIF in tests that assume equal slopes, even with a known anchor. Under impact, three methods whose matching needs equal means had inflated Type I error.</p><p>The signs in registered rule 2b were corrected after the simulation was run, and the results with the registered and with the corrected signs are both reported. Code: MIT.</p>",
   "creators": [
     {
       "name": "Wang, Qiu",
@@ -12,13 +12,10 @@
   ],
   "keywords": [
     "differential item functioning",
+    "anchor items",
+    "impact",
     "power analysis",
-    "simulation study",
-    "unequal discrimination",
-    "Mantel-Haenszel",
-    "logistic regression",
-    "MIMIC",
-    "Rasch tree"
+    "small samples"
   ],
   "related_identifiers": [
     {

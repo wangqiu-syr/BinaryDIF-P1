@@ -1,0 +1,5 @@
+"hypothesis","predictions","verdict","rules_passed"
+"E1","registered","Supported","(a) TRUE; (b) TRUE; (c) TRUE; (d) TRUE"
+"E2","registered (protocol section 6)","Not supported","CML (a) TRUE; CML (b) FALSE; CML (c) TRUE; CML (d) TRUE; MH (a) FALSE; MH (b) FALSE; MH (c) TRUE; MH (d) TRUE; M-SP (e) TRUE"
+"E2 corrected","corrected, a deviation (R/13 bug fix; predictions_corrected.csv)","Partly supported","CML (a) TRUE; CML (b) TRUE; CML (c) TRUE; CML (d) TRUE; MH (a) FALSE; MH (b) TRUE; MH (c) TRUE; MH (d) TRUE; M-SP (e) TRUE"
+"E3","registered","Supported","(a) TRUE; (b) TRUE"

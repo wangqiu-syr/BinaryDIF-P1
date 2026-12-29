@@ -1,8 +1,8 @@
 # A′ rerun of method 11: specification (2026-12-06)
 
-Written and committed before any run on study seeds. Sources: `from_code/2026-12-06_p1-review-consensus.md`
-section 7 and decisions 2, 7, 8 in section 6; `results/power_extension/m11_platform_compare/s1_checks.txt`
-item 4; `from_code/handoff.md` on `main` (ef9cecf), task "P1 S2". Branch `claude/p1-s2-aprime`, started
+Written and committed before any run on study seeds. Sources: an internal review
+(section 7 and decisions 2, 7, 8); `results/power_extension/m11_platform_compare/s1_checks.txt`
+item 4. Written on a working branch started
 from `main` at ef9cecf (the merge of PR #6; S1's PR was merged before it). Script `R/18_method11_aprime.R`;
 outputs in this folder.
 

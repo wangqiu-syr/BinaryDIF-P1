@@ -1,0 +1,127 @@
+"level","cell","block","n_R","n_F","items","direction","impact","dif","method","conditions","reps","dif_items_in_anchor","dif_items_mcse","items_without_dif_in_anchor","items_without_dif_mcse","share_dif_in_anchor","share_mcse","empty_anchor","prop_no_final_flag","prop_fewer_than_2_left","missing_p"
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","mixed",NA,0.5,"cml_purified",2,300,2.4167,0.0271,6.675,0.0228,0.2627,0.0025,0,0.3817,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","mixed",NA,0.5,"cml_purified",2,300,2.07,0.0299,6.6583,0.0239,0.2327,0.0028,0,0.2183,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","mixed",NA,0.5,"cml_purified",2,300,1.7733,0.0324,6.5667,0.0263,0.2069,0.0033,0,0.12,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","mixed",NA,0.5,"cml_purified",2,300,1.14,0.0328,6.5783,0.0283,0.1404,0.0038,0,0.0267,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","mixed",NA,0.8,"cml_purified",2,300,1.895,0.0315,6.6183,0.0256,0.2169,0.0032,0,0.15,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","mixed",NA,0.8,"cml_purified",2,300,1.2017,0.0335,6.615,0.0253,0.1459,0.0038,0,0.035,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","mixed",NA,0.8,"cml_purified",2,300,0.6617,0.028,6.5967,0.0256,0.0848,0.0035,0,0.005,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","mixed",NA,0.8,"cml_purified",2,300,0.2033,0.0177,6.6733,0.0225,0.0271,0.0024,0,0,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","one-way",NA,0.5,"cml_purified",2,300,2.6817,0.0227,6.5633,0.0281,0.2892,0.0023,0,0.4683,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","one-way",NA,0.5,"cml_purified",2,300,2.355,0.0314,6.4883,0.0298,0.263,0.0033,0,0.2683,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","one-way",NA,0.5,"cml_purified",2,300,2.1017,0.0377,6.5433,0.0297,0.237,0.004,0,0.225,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","one-way",NA,0.5,"cml_purified",2,300,1.575,0.0429,6.4083,0.0354,0.1884,0.005,0,0.0933,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","one-way",NA,0.8,"cml_purified",2,300,2.2467,0.0353,6.5283,0.0295,0.2507,0.0037,0,0.2667,0,0
+"size by direction (mean over impact)",NA,NA,250,50,"Rasch","one-way",NA,0.8,"cml_purified",2,300,1.7517,0.0412,6.5083,0.03,0.203,0.0044,0,0.1567,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","one-way",NA,0.8,"cml_purified",2,300,1.565,0.0432,6.4183,0.034,0.1866,0.005,0,0.0967,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","one-way",NA,0.8,"cml_purified",2,300,0.89,0.0407,6.4617,0.0334,0.1119,0.005,0,0.0283,0,0
+"size by direction (mean over impact)",NA,NA,400,100,"Rasch","one-way",NA,0.8,"cml_purified",2,300,0.9117,0.0388,6.4717,0.0321,0.1152,0.0048,0,0.0233,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","one-way",NA,0.8,"cml_purified",2,300,0.265,0.0236,6.5883,0.0291,0.0357,0.0032,0,0.0017,0,0
+"size by direction (mean over impact)",NA,NA,250,50,"2PL","one-way",NA,0.8,"cml_purified",2,300,1.805,0.041,6.4133,0.035,0.2126,0.0047,0,0.1233,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"2PL","one-way",NA,0.8,"cml_purified",2,300,0.9867,0.0401,6.375,0.0344,0.1256,0.005,0,0.0217,0,0
+"size by direction (mean over impact)",NA,NA,400,100,"2PL","one-way",NA,0.8,"cml_purified",2,300,0.9383,0.0408,6.3367,0.0387,0.1217,0.0053,0,0.025,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","mixed",NA,0.5,"mh_purified",2,300,2.4867,0.0257,6.6383,0.0241,0.27,0.0024,0,0.395,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","mixed",NA,0.5,"mh_purified",2,300,2.1133,0.0299,6.66,0.0248,0.2366,0.0028,0,0.24,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","mixed",NA,0.5,"mh_purified",2,300,1.8267,0.0319,6.615,0.025,0.211,0.0033,0,0.1283,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","mixed",NA,0.5,"mh_purified",2,300,1.16,0.0322,6.5917,0.0272,0.1426,0.0038,0,0.0217,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","mixed",NA,0.8,"mh_purified",2,300,1.9767,0.03,6.64,0.024,0.2243,0.0029,0,0.185,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","mixed",NA,0.8,"mh_purified",2,300,1.2683,0.0328,6.6083,0.0259,0.1541,0.0037,0,0.035,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","mixed",NA,0.8,"mh_purified",2,300,0.72,0.0283,6.5867,0.0262,0.0922,0.0035,0,0.0033,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","mixed",NA,0.8,"mh_purified",2,300,0.225,0.019,6.6767,0.0217,0.0297,0.0025,0,0,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","one-way",NA,0.5,"mh_purified",2,300,2.7083,0.0225,6.6283,0.0251,0.2888,0.0022,0,0.5117,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","one-way",NA,0.5,"mh_purified",2,300,2.3883,0.0318,6.5083,0.0286,0.2648,0.0033,0,0.3017,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","one-way",NA,0.5,"mh_purified",2,300,2.1583,0.0364,6.5183,0.0306,0.2433,0.0039,0,0.2267,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","one-way",NA,0.5,"mh_purified",2,300,1.615,0.0423,6.4417,0.034,0.1915,0.0048,0,0.1067,0,0
+"size by direction (mean over impact)",NA,NA,50,50,"Rasch","one-way",NA,0.8,"mh_purified",2,300,2.3317,0.0328,6.58,0.0278,0.257,0.0033,0,0.3233,0,0
+"size by direction (mean over impact)",NA,NA,250,50,"Rasch","one-way",NA,0.8,"mh_purified",2,300,1.785,0.0404,6.505,0.03,0.2069,0.0044,0,0.1533,0,0
+"size by direction (mean over impact)",NA,NA,100,100,"Rasch","one-way",NA,0.8,"mh_purified",2,300,1.5583,0.0432,6.4267,0.0341,0.1858,0.005,0,0.0933,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"Rasch","one-way",NA,0.8,"mh_purified",2,300,0.9633,0.0415,6.4667,0.0331,0.1201,0.0051,0,0.0317,0,0
+"size by direction (mean over impact)",NA,NA,400,100,"Rasch","one-way",NA,0.8,"mh_purified",2,300,0.9367,0.0396,6.4633,0.0322,0.118,0.0049,0,0.0217,0,0
+"size by direction (mean over impact)",NA,NA,250,250,"Rasch","one-way",NA,0.8,"mh_purified",2,300,0.2817,0.0235,6.5983,0.0279,0.0379,0.0031,0,0.0017,0,0
+"size by direction (mean over impact)",NA,NA,250,50,"2PL","one-way",NA,0.8,"mh_purified",2,300,1.87,0.0411,6.44,0.0366,0.2185,0.0048,0,0.1617,0,0
+"size by direction (mean over impact)",NA,NA,150,150,"2PL","one-way",NA,0.8,"mh_purified",2,300,0.9983,0.0408,6.4417,0.0333,0.1257,0.0051,0,0.0283,0,0
+"size by direction (mean over impact)",NA,NA,400,100,"2PL","one-way",NA,0.8,"mh_purified",2,300,0.9583,0.0409,6.39,0.0391,0.1243,0.0054,0,0.02,0,0
+"condition",1,"A",50,50,"Rasch","one-way",0,0.5,"mh_purified",1,300,2.74,0.0291,6.64,0.0336,0.2911,0.0027,0,0.53,0,0
+"condition",1,"A",50,50,"Rasch","one-way",0,0.5,"cml_purified",1,300,2.67,0.0314,6.61,0.0371,0.2866,0.003,0,0.4767,0,0
+"condition",2,"A",50,50,"Rasch","one-way",0,0.8,"mh_purified",1,300,2.3567,0.0447,6.57,0.0419,0.2604,0.0046,0,0.31,0,0
+"condition",2,"A",50,50,"Rasch","one-way",0,0.8,"cml_purified",1,300,2.29,0.0493,6.5167,0.0426,0.2551,0.0052,0,0.2667,0,0
+"condition",3,"A",50,50,"Rasch","one-way",0.5,0.5,"mh_purified",1,300,2.6767,0.0343,6.6167,0.0373,0.2866,0.0034,0,0.4933,0,0
+"condition",3,"A",50,50,"Rasch","one-way",0.5,0.5,"cml_purified",1,300,2.6933,0.0327,6.5167,0.0424,0.2918,0.0034,0,0.46,0,0
+"condition",4,"A",50,50,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,2.3067,0.0481,6.59,0.0367,0.2537,0.0048,0,0.3367,0,0
+"condition",4,"A",50,50,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,2.2033,0.0505,6.54,0.0407,0.2463,0.0053,0,0.2667,0,0
+"condition",5,"A",50,50,"Rasch","mixed",0,0.5,"mh_purified",1,300,2.4867,0.0358,6.6367,0.033,0.2701,0.0033,0,0.3867,0,0
+"condition",5,"A",50,50,"Rasch","mixed",0,0.5,"cml_purified",1,300,2.43,0.0368,6.6467,0.0331,0.2651,0.0034,0,0.37,0,0
+"condition",6,"A",50,50,"Rasch","mixed",0,0.8,"mh_purified",1,300,1.9467,0.0421,6.64,0.0346,0.2216,0.0041,0,0.1667,0,0
+"condition",6,"A",50,50,"Rasch","mixed",0,0.8,"cml_purified",1,300,1.8767,0.0433,6.6267,0.0354,0.2151,0.0044,0,0.1267,0,0
+"condition",7,"A",50,50,"Rasch","mixed",0.5,0.5,"mh_purified",1,300,2.4867,0.037,6.64,0.0352,0.2699,0.0034,0,0.4033,0,0
+"condition",7,"A",50,50,"Rasch","mixed",0.5,0.5,"cml_purified",1,300,2.4033,0.0398,6.7033,0.0314,0.2602,0.0036,0,0.3933,0,0
+"condition",8,"A",50,50,"Rasch","mixed",0.5,0.8,"mh_purified",1,300,2.0067,0.0428,6.64,0.0332,0.2269,0.004,0,0.2033,0,0
+"condition",8,"A",50,50,"Rasch","mixed",0.5,0.8,"cml_purified",1,300,1.9133,0.0457,6.61,0.0371,0.2186,0.0046,0,0.1733,0,0
+"condition",9,"A",100,100,"Rasch","one-way",0,0.5,"mh_purified",1,300,2.3467,0.0467,6.51,0.0402,0.2609,0.0049,0,0.2867,0,0
+"condition",9,"A",100,100,"Rasch","one-way",0,0.5,"cml_purified",1,300,2.3067,0.0453,6.4667,0.0426,0.2597,0.0048,0,0.2367,0,0
+"condition",10,"A",100,100,"Rasch","one-way",0,0.8,"mh_purified",1,300,1.51,0.0622,6.4533,0.0443,0.1785,0.0071,0,0.0967,0,0
+"condition",10,"A",100,100,"Rasch","one-way",0,0.8,"cml_purified",1,300,1.5367,0.0629,6.4033,0.0479,0.1827,0.0072,0,0.11,0,0
+"condition",11,"A",100,100,"Rasch","one-way",0.5,0.5,"mh_purified",1,300,2.43,0.0432,6.5067,0.0408,0.2686,0.0044,0,0.3167,0,0
+"condition",11,"A",100,100,"Rasch","one-way",0.5,0.5,"cml_purified",1,300,2.4033,0.0436,6.51,0.0418,0.2663,0.0045,0,0.3,0,0
+"condition",12,"A",100,100,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,1.6067,0.0599,6.4,0.0519,0.1932,0.0071,0,0.09,0,0
+"condition",12,"A",100,100,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,1.5933,0.0594,6.4333,0.0483,0.1905,0.0069,0,0.0833,0,0
+"condition",13,"A",100,100,"Rasch","mixed",0,0.5,"mh_purified",1,300,2.1133,0.0438,6.6733,0.034,0.2355,0.0041,0,0.2533,0,0
+"condition",13,"A",100,100,"Rasch","mixed",0,0.5,"cml_purified",1,300,2.0667,0.0439,6.67,0.0334,0.2316,0.0041,0,0.2467,0,0
+"condition",14,"A",100,100,"Rasch","mixed",0,0.8,"mh_purified",1,300,1.2367,0.0441,6.5933,0.0369,0.1519,0.005,0,0.0233,0,0
+"condition",14,"A",100,100,"Rasch","mixed",0,0.8,"cml_purified",1,300,1.21,0.0467,6.6233,0.0335,0.1467,0.0052,0,0.0367,0,0
+"condition",15,"A",100,100,"Rasch","mixed",0.5,0.5,"mh_purified",1,300,2.1133,0.0406,6.6467,0.036,0.2377,0.0038,0,0.2267,0,0
+"condition",15,"A",100,100,"Rasch","mixed",0.5,0.5,"cml_purified",1,300,2.0733,0.0407,6.6467,0.0341,0.2338,0.0039,0,0.19,0,0
+"condition",16,"A",100,100,"Rasch","mixed",0.5,0.8,"mh_purified",1,300,1.3,0.0485,6.6233,0.0363,0.1563,0.0054,0,0.0467,0,0
+"condition",16,"A",100,100,"Rasch","mixed",0.5,0.8,"cml_purified",1,300,1.1933,0.048,6.6067,0.038,0.1451,0.0055,0,0.0333,0,0
+"condition",17,"A",150,150,"Rasch","one-way",0,0.5,"mh_purified",1,300,2.1267,0.0523,6.5733,0.0397,0.238,0.0055,0,0.23,0,0
+"condition",17,"A",150,150,"Rasch","one-way",0,0.5,"cml_purified",1,300,2.1067,0.0533,6.5567,0.042,0.237,0.0057,0,0.2367,0,0
+"condition",18,"A",150,150,"Rasch","one-way",0,0.8,"mh_purified",1,300,0.9833,0.0585,6.42,0.0487,0.124,0.0072,0,0.0333,0,0
+"condition",18,"A",150,150,"Rasch","one-way",0,0.8,"cml_purified",1,300,0.94,0.0575,6.4167,0.0492,0.1195,0.0072,0,0.0267,0,0
+"condition",19,"A",150,150,"Rasch","one-way",0.5,0.5,"mh_purified",1,300,2.19,0.0507,6.4633,0.0466,0.2487,0.0055,0,0.2233,0,0
+"condition",19,"A",150,150,"Rasch","one-way",0.5,0.5,"cml_purified",1,300,2.0967,0.0532,6.53,0.0421,0.2369,0.0057,0,0.2133,0,0
+"condition",20,"A",150,150,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,0.9433,0.059,6.5133,0.0447,0.1162,0.0071,0,0.03,0,0
+"condition",20,"A",150,150,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,0.84,0.0575,6.5067,0.0452,0.1044,0.007,0,0.03,0,0
+"condition",21,"A",150,150,"Rasch","mixed",0,0.5,"mh_purified",1,300,1.8467,0.0431,6.6067,0.0368,0.2138,0.0044,0,0.1267,0,0
+"condition",21,"A",150,150,"Rasch","mixed",0,0.5,"cml_purified",1,300,1.8033,0.0442,6.5733,0.0374,0.2101,0.0045,0,0.1167,0,0
+"condition",22,"A",150,150,"Rasch","mixed",0,0.8,"mh_purified",1,300,0.66,0.0388,6.5833,0.0358,0.0848,0.0049,0,0,0,0
+"condition",22,"A",150,150,"Rasch","mixed",0,0.8,"cml_purified",1,300,0.62,0.0373,6.58,0.0373,0.0803,0.0047,0,0,0,0
+"condition",23,"A",150,150,"Rasch","mixed",0.5,0.5,"mh_purified",1,300,1.8067,0.0471,6.6233,0.0338,0.2082,0.0049,0,0.13,0,0
+"condition",23,"A",150,150,"Rasch","mixed",0.5,0.5,"cml_purified",1,300,1.7433,0.0474,6.56,0.0369,0.2037,0.0049,0,0.1233,0,0
+"condition",24,"A",150,150,"Rasch","mixed",0.5,0.8,"mh_purified",1,300,0.78,0.0411,6.59,0.0382,0.0997,0.0051,0,0.0067,0,0
+"condition",24,"A",150,150,"Rasch","mixed",0.5,0.8,"cml_purified",1,300,0.7033,0.0418,6.6133,0.0349,0.0892,0.0051,0,0.01,0,0
+"condition",25,"A",250,250,"Rasch","one-way",0,0.5,"mh_purified",1,300,1.5267,0.0602,6.46,0.0475,0.182,0.007,0,0.09,0,0
+"condition",25,"A",250,250,"Rasch","one-way",0,0.5,"cml_purified",1,300,1.4933,0.0602,6.4267,0.0476,0.1794,0.007,0,0.0667,0,0
+"condition",26,"A",250,250,"Rasch","one-way",0,0.8,"mh_purified",1,300,0.29,0.033,6.6133,0.0355,0.0379,0.0042,0,0.0033,0,0
+"condition",26,"A",250,250,"Rasch","one-way",0,0.8,"cml_purified",1,300,0.2933,0.0344,6.6,0.0389,0.0388,0.0045,0,0,0,0
+"condition",27,"A",250,250,"Rasch","one-way",0.5,0.5,"mh_purified",1,300,1.7033,0.0594,6.4233,0.0488,0.201,0.0067,0,0.1233,0,0
+"condition",27,"A",250,250,"Rasch","one-way",0.5,0.5,"cml_purified",1,300,1.6567,0.0612,6.39,0.0525,0.1974,0.0071,0,0.12,0,0
+"condition",28,"A",250,250,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,0.2733,0.0333,6.5833,0.0431,0.0378,0.0046,0,0,0,0
+"condition",28,"A",250,250,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,0.2367,0.0324,6.5767,0.0432,0.0325,0.0046,0,0.0033,0,0
+"condition",29,"A",250,250,"Rasch","mixed",0,0.5,"mh_purified",1,300,1.1267,0.0444,6.6133,0.0349,0.1379,0.0051,0,0.02,0,0
+"condition",29,"A",250,250,"Rasch","mixed",0,0.5,"cml_purified",1,300,1.1267,0.0449,6.5967,0.0375,0.1384,0.0052,0,0.0167,0,0
+"condition",30,"A",250,250,"Rasch","mixed",0,0.8,"mh_purified",1,300,0.19,0.0255,6.67,0.0324,0.0252,0.0034,0,0,0,0
+"condition",30,"A",250,250,"Rasch","mixed",0,0.8,"cml_purified",1,300,0.18,0.0241,6.6767,0.0316,0.024,0.0032,0,0,0,0
+"condition",31,"A",250,250,"Rasch","mixed",0.5,0.5,"mh_purified",1,300,1.1933,0.0466,6.57,0.0416,0.1473,0.0056,0,0.0233,0,0
+"condition",31,"A",250,250,"Rasch","mixed",0.5,0.5,"cml_purified",1,300,1.1533,0.0478,6.56,0.0425,0.1424,0.0056,0,0.0367,0,0
+"condition",32,"A",250,250,"Rasch","mixed",0.5,0.8,"mh_purified",1,300,0.26,0.0283,6.6833,0.0289,0.0342,0.0037,0,0,0,0
+"condition",32,"A",250,250,"Rasch","mixed",0.5,0.8,"cml_purified",1,300,0.2267,0.026,6.67,0.0321,0.0302,0.0035,0,0,0,0
+"condition",42,"B",150,150,"2PL","one-way",0,0.8,"mh_purified",1,300,0.98,0.0572,6.5267,0.0405,0.1204,0.0068,0,0.0367,0,0
+"condition",42,"B",150,150,"2PL","one-way",0,0.8,"cml_purified",1,300,0.9733,0.0552,6.4833,0.0424,0.121,0.0066,0,0.0267,0,0
+"condition",44,"B",150,150,"2PL","one-way",0.5,0.8,"mh_purified",1,300,1.0167,0.0581,6.3567,0.0529,0.1311,0.0075,0,0.02,0,0
+"condition",44,"B",150,150,"2PL","one-way",0.5,0.8,"cml_purified",1,300,1,0.0582,6.2667,0.0541,0.1301,0.0075,0,0.0167,0,0
+"condition",46,"B",250,50,"Rasch","one-way",0,0.8,"mh_purified",1,300,1.8067,0.0561,6.4733,0.0434,0.2102,0.0061,0,0.1433,0,0
+"condition",46,"B",250,50,"Rasch","one-way",0,0.8,"cml_purified",1,300,1.7333,0.0571,6.4767,0.0436,0.2025,0.0062,0,0.14,0,0
+"condition",48,"B",250,50,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,1.7633,0.058,6.5367,0.0415,0.2036,0.0063,0,0.1633,0,0
+"condition",48,"B",250,50,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,1.77,0.0593,6.54,0.0412,0.2035,0.0064,0,0.1733,0,0
+"condition",50,"B",250,50,"2PL","one-way",0,0.8,"mh_purified",1,300,1.9567,0.0583,6.48,0.0501,0.2254,0.0066,0,0.2033,0,0
+"condition",50,"B",250,50,"2PL","one-way",0,0.8,"cml_purified",1,300,1.8867,0.0584,6.4867,0.0471,0.218,0.0066,0,0.15,0,0
+"condition",52,"B",250,50,"2PL","one-way",0.5,0.8,"mh_purified",1,300,1.7833,0.0581,6.4,0.0534,0.2117,0.0068,0,0.12,0,0
+"condition",52,"B",250,50,"2PL","one-way",0.5,0.8,"cml_purified",1,300,1.7233,0.0574,6.34,0.0519,0.2073,0.0068,0,0.0967,0,0
+"condition",54,"B",400,100,"Rasch","one-way",0,0.8,"mh_purified",1,300,1.0233,0.0581,6.4433,0.0463,0.128,0.0072,0,0.0267,0,0
+"condition",54,"B",400,100,"Rasch","one-way",0,0.8,"cml_purified",1,300,0.98,0.0553,6.4633,0.0454,0.1231,0.0068,0,0.0267,0,0
+"condition",56,"B",400,100,"Rasch","one-way",0.5,0.8,"mh_purified",1,300,0.85,0.0539,6.4833,0.0449,0.108,0.0067,0,0.0167,0,0
+"condition",56,"B",400,100,"Rasch","one-way",0.5,0.8,"cml_purified",1,300,0.8433,0.0546,6.48,0.0454,0.1072,0.0068,0,0.02,0,0
+"condition",58,"B",400,100,"2PL","one-way",0,0.8,"mh_purified",1,300,0.8867,0.0536,6.4633,0.0494,0.114,0.0069,0,0.0133,0,0
+"condition",58,"B",400,100,"2PL","one-way",0,0.8,"cml_purified",1,300,0.8767,0.0549,6.4633,0.0496,0.1117,0.0069,0,0.0233,0,0
+"condition",60,"B",400,100,"2PL","one-way",0.5,0.8,"mh_purified",1,300,1.03,0.0616,6.3167,0.0607,0.1346,0.0083,0,0.0267,0,0
+"condition",60,"B",400,100,"2PL","one-way",0.5,0.8,"cml_purified",1,300,1,0.0605,6.21,0.0593,0.1316,0.008,0,0.0267,0,0

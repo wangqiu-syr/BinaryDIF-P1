@@ -84,7 +84,7 @@ wcsv <- function(d, f) write.csv(d, file.path(OUT, f), row.names = FALSE)
 ## chi-square without continuity correction, (sum a - sum E(a))^2 / sum V. Purification is ignored, so
 ## these are the unpurified test's values; the purified test as run is about .0025-.003 lower (review R1,
 ## 2026-12-06; wording corrected in S3, 2026-12-08). Not a registered prediction.
-## Reproduces the values of the lost 2026-11-22 scratch script (from_code/2026-11-22_p1-summary.md).
+## Reproduces the values of an earlier working script of 2026-11-22.
 mh_population <- function() {
   ep <- new.env(); sys.source(file.path("R", "power", "exact_power.R"), envir = ep)   # GRID_Z, GRID_W, patterns()
   b0 <- c(-1, -1, -1, 0, 0, 0, 0, 1, 1, 1); a2p <- c(1.0, 0.7, 1.4, 0.7, 1.0, 1.4, 1.0, 0.7, 1.4, 1.0)

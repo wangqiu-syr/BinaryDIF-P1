@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this report or its code, please cite it as below."
+message: "If you use this paper or its code, please cite it as below."
 type: software
-title: "When groups differ: A registered simulation of DIF tests for binary items under unequal groups, unequal discrimination and impact"
-# DRAFT: version, date-released, doi and repository-code to be set at the first release.
-version: 0.2.0
+title: "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales"
+# date-released and doi are added at the first release.
+version: 1.0.0
 license: MIT
 repository-code: "https://github.com/wangqiu-syr/BinaryDIF-P1"
 identifiers:
@@ -11,20 +11,21 @@ identifiers:
     value: "https://osf.io/35nvh/"
     description: "OSF registration of the simulation protocol and predictions (2026-11-21)"
 abstract: >-
-  A simulation registered on OSF (60 conditions, 300 replications each) of item-level differential
-  item functioning (DIF) tests for binary items with unequal groups, unequal discrimination and
-  impact. An exact power analysis, computed before any data were generated, predicted the simulated
-  power; unequal slopes with impact create artificial DIF in Rasch-based tests; methods that match on
-  the rest score are biased under impact.
+  A registered simulation of 13 methods for detecting differential item functioning (DIF) in scales
+  of ten binary items, in 60 conditions with groups that differ in size and in mean ability (impact).
+  With equal slopes and equal means, two unequal designs had the power of balanced groups of the
+  harmonic-mean size, within the registered margins. When DIF favoured one group, methods that
+  searched for an anchor lost power and flagged more items without DIF. Impact combined with unequal
+  slopes produced false DIF in tests that assume equal slopes, even with a known anchor. Under
+  impact, three methods whose matching needs equal means had inflated Type I error. The signs in
+  registered rule 2b were corrected after the simulation was run, and the results with the registered
+  and with the corrected signs are both reported.
 keywords:
   - differential item functioning
+  - anchor items
+  - impact
   - power analysis
-  - simulation study
-  - unequal discrimination
-  - Mantel-Haenszel
-  - logistic regression
-  - MIMIC
-  - Rasch tree
+  - small samples
 authors:
   - family-names: Wang
     given-names: Qiu
@@ -37,5 +38,6 @@ references:
       - family-names: Wang
         given-names: Qiu
     year: 2026
+    version: 1.0.1
     doi: "10.5281/zenodo.24447164"
-    notes: "P0; source of results/power_study/rates.csv and of the frozen P0 code"
+    notes: "The earlier study; source of results/power_study/rates.csv and of the frozen code in R/functions.R and R/power/"

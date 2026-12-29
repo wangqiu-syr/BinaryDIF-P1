@@ -1,4 +1,4 @@
-S1 reconciliation checks (2026-12-06; branch claude/p1-reconcile; R 4.3.3, base R, apt r-base-core)
+S1 reconciliation checks (2026-12-06; R 4.3.3, base R, apt r-base-core)
 
 1. R/15 rerun after the merges, with the method 11 duplicate guard (commit "R/15: method 11
    duplicate guard"). The guard passed: no duplicated (cell, rep, method, item) rows in
@@ -30,7 +30,7 @@ S1 reconciliation checks (2026-12-06; branch claude/p1-reconcile; R 4.3.3, base 
    committed; main's files stay.
 
 2. MH population values: main's mh_population() (a3ff3a2) vs R3's R/15 section (8636656, on
-   claude/zen-johnson-mwtpel). Averaged over the slope groups at impact 0.5, main's item-level
+   another working branch). Averaged over the slope groups at impact 0.5, main's item-level
    values give, for 150+150 / 250+50 / 400+100:
      high slope (i3 i6 i9): delta -0.0755 / -0.0757 / -0.0757, Type I .0566 / .0537 / .0572
      low slope  (i2 i4 i8): delta +0.0579 / +0.0580 / +0.0580, Type I .0551 / .0528 / .0555

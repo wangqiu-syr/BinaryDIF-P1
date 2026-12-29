@@ -1,20 +1,22 @@
 # Provenance
 
-Every file in this repository was copied from the author's lab notebook (a private git repository,
-`binary-dif-mimic-lrt-raschtree`) or written for this repository. No git history was carried over.
+Every file in this repository was copied from the author's lab notebook (a private git repository)
+or written for this repository. No git history was carried over.
 
 ## Sources
 
 | What | Lab-notebook source |
 |---|---|
-| Everything in the table below | branch `main` at commit `3e87634` (2026-12-08), copied unchanged; each file's blob hash matches `3e87634` |
+| Everything in the table below | branch `main` at commit `3e87634` (2026-12-08), copied unchanged; each file's blob hash matched `3e87634` when it was copied. Five files changed later (see "Changes") |
 | `R/13_extension_predict_registered.R` | `R/13_extension_predict.R` at tag `p1-registered-5716f64` (commit `5716f64`, 2026-11-21 23:35 UTC), unchanged |
-| `report/report.md` | `papers/p1/report/report.md` (V2) at commit `47bd734` (2026-12-10), with the NSDUH 2023 application removed: see below |
-| `report/supplement_deviations.md` | `papers/p1/report/supplement_deviations.md` at commit `47bd734`, with its NSDUH lines removed or redirected to P2.1: the header (title and path), the source-table note, six source rows no longer cited (Andersen, Asparouhov & Muthén, Benjamini & Hochberg, SAMHSA, Uebelacker et al., Zwick 2012) and the NSDUH sessionInfo in the software note |
+| `report/supplement_deviations.md` | `papers/p1/report/supplement_deviations.md` at commit `47bd734`, without the lines on a separate study (P2.1). Later changes are listed under "Changes" |
 | `docs/protocols/prereg_evidence.md` | the two P1 sections (lines 43–115) of `docs/protocols/prereg_evidence.md` at `3e87634`, under a new heading; the citation of the raw GitHub push log replaced by "Raw GitHub push-event export retained by the author; available on request" |
 | `CITATION.cff` | `CITATION.cff` at `3e87634`, rewritten for P1 |
 | `LICENSE-report` | the lab notebook's `papers/p0/LICENSE-report` (CC BY 4.0), with the file list changed for P1 |
-| `README.md`, `docs/provenance.md`, `.gitignore`, `.gitattributes` (the GitHub-created file, extended), `.zenodo.json` (draft), `report/check/number_check.R`, `report/check/number_check.txt` | written for this repository |
+| `README.md`, `docs/provenance.md`, `.gitignore`, `.gitattributes` (the GitHub-created file, extended), `.zenodo.json` | written for this repository |
+| `report/paper.pdf`, `report/supplement.pdf` | built from `report/paper.md` and `report/supplement.md` with LaTeX. The LaTeX files are not in this repository |
+| `report/paper.md`, `report/supplement.md` | the final text of the paper and the supplement, written for this repository |
+| `R/paper/`, `results/paper/` | written for this repository: the scripts behind the tables and figures of the paper and the supplement, and their output (`R/paper/README.md`) |
 
 ## Tags and registration
 
@@ -30,58 +32,43 @@ Every file in this repository was copied from the author's lab notebook (a priva
 The protocol file and `results/power_extension/predictions.csv` are identical to their versions at
 `5716f64` (same git blobs).
 
-## The report
+## The paper
 
-`report/report.md` is V2 (`47bd734`) without its section 4 (the NSDUH 2023 application, which
-belongs to P2.1). NSDUH was also taken out of the title, the header, the abstract, the keywords,
-the introduction (its third question), the Discussion (three paragraphs, four limitations, and the NESARC sentence of a fifth),
-the Conclusions (second paragraph), the data and code availability section and the reference list
-(six entries cited only in that section). Discussion and Conclusions are renumbered 4 and 5. Tables
-1–8 and Figures 1–4 keep their numbers. Figure links point to `papers/p1/results/`. No simulation
-number was changed: `report/check/number_check.txt` lists the check and every edited line.
+*When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in
+Short Binary Scales*. The paper is `report/paper.pdf` and its supplement is `report/supplement.pdf`.
+`report/paper.md` and `report/supplement.md` hold the same text.
 
-V2 was taken from a working branch of the lab notebook, commit `47bd734` only (three files, by
-`git show`). Nothing else from that branch is in this repository.
+`R/paper/` makes the figures, Tables 7 to 9 and S2 to S6, and the numbers in the text that are in no
+table, figure or summary file. All other numbers in the text are in
+`results/power_extension/summary/`.
 
-## Changes after the first commit
+## Changes
 
-2026-12-10, in this repository (not in the lab notebook):
-- **Recommendation table and key findings.** `report/report.md` opens §3 with a new Table 3 (each
-  method's rating by condition, with its note) and five key findings. The abstract is rewritten
-  around the findings. The former Tables 3–8 are renumbered 4–9, here and in
-  `report/supplement_deviations.md`. The README's key findings and recommendation table follow the
-  report. `report/check/number_check.R` gained a Part 2 that recomputes every Table 3 cell and the
-  findings' derived numbers from `results/power_extension/summary/rates.csv` and
-  `rates_slope_2pl.csv`.
-- **P0's method names.** Method labels in the report, the README and the figures follow P0's report,
-  Table 7 (method 3: "MIMIC, baseline specification"), except that method 8 is "Rasch tree +
-  anchortest", without P0's "(baseline)". In Table 3, anchortest without the tree's gate is rated partly
-  for 2PL items without impact, as the table's rule requires (its lowest- or highest-slope items reach .078). `papers/p1/R/p1_figures.R` changed in its
-  labels only, plus two layout fixes: Figure 4's legend has four rows, and Figure 2's x-axis limits
-  are unnamed so that ggplot2 4 keeps the slope labels. Figures 1, 2 and 4 (PNG and PDF) were
-  re-rendered in R 4.5.1 with ggplot2 4.0.3 and the original font (DejaVu Sans);
-  `papers/p1/results/p1_figures_rerender_sessionInfo.txt` records the run. The blob hashes in the
-  table below no longer hold for `p1_figures.R` and the six re-rendered figure files; Figure 3 and
-  the other files in `papers/p1/results/` are unchanged.
-- **Title and rating symbols.** The title is now "When groups differ: A registered simulation of DIF
-  tests for binary items under unequal groups, unequal discrimination and impact" (README, report,
-  `CITATION.cff`, `.zenodo.json`). The ratings in Table 3 and the README use ✅ recommended,
-  ⚠️ partly and ❌ not recommended.
+An earlier report ("version 2", `report/report.md`) was in this repository from the first commit until
+December 2026. It is in the Git history at commit `5287028`.
 
-2026-12-11:
-- **Findings, rule and terms.** Findings 1, 3 and 4 (README, abstract, report §3) state the tree's
-  Type I error over all ten items (.022; single items up to .037, from `item_rates.csv`) and its
-  power at 50 per group with mixed DIF and at 250 per group. "Extreme-slope items" now means only
-  the six-item pool of hypothesis E2; Table 3's brackets are "the items with the lowest or highest
-  slope", and the note says where each maximum lies. The rating rule checks those items for
-  inflation only (not above .065); no rating changed. The Table 3 note states that method 11 ran 100
-  replications. `report/check/number_check.R` recomputes the new numbers.
+December 2026, for version 1.0.0:
+- **The paper replaces the earlier report.** Removed: `report/report.md`, `report/check/`, and the
+  scripts, tables and figures of the earlier report in `papers/p1/R/` and `papers/p1/results/`. The
+  registered protocol stays in `papers/p1/protocol/`.
+- **New title and summary** in `README.md`, `CITATION.cff` and `.zenodo.json`.
+- **`report/supplement_deviations.md`:** new title and introduction, references to the paper and its
+  supplement, the wording on rule 2b (its signs were corrected, and the hypothesis did not change), and
+  entry (i) on the analyses added after the results were known. Section 3, the source list of the earlier
+  report, was removed. The sources of the paper and the supplement are in their own reference lists.
+- **Comments and notes only:** references to private working notes were removed from
+  `R/15_extension_summary.R`, `R/17_m11_platform_compare.R`, `R/18_method11_aprime.R`,
+  `results/power_extension/m11_aprime/2026-12-06_aprime_specification.md` and
+  `results/power_extension/m11_platform_compare/s1_checks.txt`. The table below gives the hashes of
+  these five files before this change. No code and no result changed.
 
 ## P0 files
 
 `R/functions.R`, `R/power/pilot_methods.R` and `R/power/study_methods.R` are frozen copies of P0
 code, used by `R/14_extension_run.R` and the tests. `results/power_study/rates.csv` is P0's output
-(lab-notebook commit `29dc42a`, 2026-11-19), used in Table 2. P0: https://doi.org/10.5281/zenodo.24447164.
+(lab-notebook commit `29dc42a`, 2026-11-19), used for rule 1b and Table 7. The comment in
+`R/power/study_methods.R` names `docs/power_study.md`, which is in P0's repository. P0 is Wang (2026a, 2026b):
+https://doi.org/10.5281/zenodo.24447164.
 
 ## Not included
 
@@ -99,27 +86,6 @@ code, used by `R/14_extension_run.R` and the tests. `results/power_study/rates.c
 | `docs/protocols/p1_osf_update_2026-11-25.md` | `7c8e8bf` (2026-12-02) | `3110688a99` |
 | `LICENSE` | `1340777` (2026-11-17) | `98ec43012d` |
 | `papers/p1/protocol/p1_simulation_ADEMP.md` | `5716f64` (2026-11-21) | `4d9c0a81cc` |
-| `papers/p1/R/p1_figures.R` | `ebb28cb` (2026-12-08) | `98724a8afa` |
-| `papers/p1/R/p1_impact_bias.R` | `fce1459` (2026-11-24) | `727e30636e` |
-| `papers/p1/R/p1_tables_part1.R` | `11c05a9` (2026-11-24) | `72d620657c` |
-| `papers/p1/results/figure1_power_neq.pdf` | `ebb28cb` (2026-12-08) | `19b4533751` |
-| `papers/p1/results/figure1_power_neq.png` | `ebb28cb` (2026-12-08) | `0bd746ca54` |
-| `papers/p1/results/figure2_type1_slope.pdf` | `58c3ce1` (2026-12-08) | `ae2e6db6fc` |
-| `papers/p1/results/figure2_type1_slope.png` | `58c3ce1` (2026-12-08) | `4328489380` |
-| `papers/p1/results/figure3_broca_vs_lr.pdf` | `da81f1d` (2026-11-24) | `28d2bda85a` |
-| `papers/p1/results/figure3_broca_vs_lr.png` | `6309220` (2026-11-24) | `20f05161cd` |
-| `papers/p1/results/figure4_aim4_clean_bias.pdf` | `e4d9069` (2026-12-08) | `5846b9f050` |
-| `papers/p1/results/figure4_aim4_clean_bias.png` | `e4d9069` (2026-12-08) | `60118d4231` |
-| `papers/p1/results/impact_bias_by_anchor.csv` | `fce1459` (2026-11-24) | `b9451e26ed` |
-| `papers/p1/results/impact_bias_mimic_check.csv` | `fce1459` (2026-11-24) | `6a50b04fe3` |
-| `papers/p1/results/impact_bias_population.csv` | `fce1459` (2026-11-24) | `e2550cfe41` |
-| `papers/p1/results/impact_bias_posterior_theta.csv` | `fce1459` (2026-11-24) | `37d2021345` |
-| `papers/p1/results/impact_bias_purification_pilot.csv` | `fce1459` (2026-11-24) | `d2f5e313a1` |
-| `papers/p1/results/impact_bias_sessionInfo.txt` | `fce1459` (2026-11-24) | `9851d78c7b` |
-| `papers/p1/results/impact_bias_vs_sim.csv` | `fce1459` (2026-11-24) | `47c9feb1b3` |
-| `papers/p1/results/p1_figures_sessionInfo.txt` | `17252b9` (2026-11-24) | `28f3da1edb` |
-| `papers/p1/results/p1_tables_part1_sessionInfo.txt` | `d860363` (2026-11-24) | `7e0de6bc36` |
-| `papers/p1/results/report_tables_part1.md` | `492be81` (2026-12-07) | `b576c6077c` |
 | `R/13_extension_predict.R` | `dae28be` (2026-11-22) | `d34d4a2152` |
 | `R/14_extension_run.R` | `570ee61` (2026-11-23) | `346830cd1e` |
 | `R/15_extension_summary.R` | `e4d9069` (2026-12-08) | `92d850c629` |

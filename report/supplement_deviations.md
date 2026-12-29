@@ -1,13 +1,15 @@
-# Supplement: implementation records, deviations from the registered protocol, and sources
+# Implementation records and deviations from the registered protocol
 
-Supplement to *Power analysis for DIF detection with binary items* (P1; `report/report.md`). The
-NSDUH 2023 application that version 2 also contained is now a separate study (P2.1), with its own
-report and supplement. The report's §3.6 summarizes the deviations in one table (Table 9);
-this supplement gives the full record (§1–§2) and the status of every cited source (§3). Its text
-was moved from the report on 2026-12-09 and revised for version 2 on 2026-12-10, unchanged in
-substance. Section, table and equation references are to the report (version 2). In version 1
-(Draft 0.1) the
-verdict table was Table 5a and the deviation table Table 5b.
+This file belongs to *When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods
+for Detecting DIF in Short Binary Scales* ([`paper.pdf`](paper.pdf)). Table S1 of the supplement
+([`supplement.pdf`](supplement.pdf), Section S4) summarizes the deviations, and this file gives the full
+record: the code behind the results (Section 1) and the deviations (Section 2).
+
+How the names here match those of the paper:
+- E1, E2 and E3 are Hypotheses 1, 2 and 3. E2 rule (b) is rule 2b, and so on.
+- P0 is Wang (2026a), with the code in Wang (2026b). P2.1 is a separate study.
+- Entries (a) to (g) in Section 2 are points a to g of Table S1. Entry (i) is point h.
+- "Clean" items are items without DIF. The six extreme-slope items are those with slopes of 0.7 and 1.4.
 
 ## 1. Implementation records
 
@@ -31,7 +33,7 @@ verdict table was Table 5a and the deviation table Table 5b.
 - `d44ee7d` and `R/18_method11_aprime.R`: the corrected rerun of method 11's estimates (deviation
   (e); called "A′" in commit messages and file names); R/15 then took method 11's estimates from it
   and added the robust n_F = 50 summaries (merged in `ea338a8`).
-- `R/20_s3_checks.R`: the counts quoted in §2 and in the report's §3 (`results/power_extension/summary_s3/`).
+- `R/20_s3_checks.R`: the counts quoted in §2 (`results/power_extension/summary_s3/`).
 
 **Method 11 (`mirt`).** Method 11 ran on the author's laptop (Windows 11, R 4.5.1, mirt 1.48). On
 that machine, the reproducibility check (protocol §7, X2) regenerated the data and matched 18,000 of
@@ -66,15 +68,16 @@ predictions (`predictions.csv`, the values in protocol §6) were computed by
 `R/13_extension_predict.R` with the focal group at θ ~ N(+μ, 1). Protocol §2 and the simulator use
 N(−μ, 1). The error was found on 22 November, after the full run, while the summary script was
 piloted. It was fixed in `dae28be` (R/13 itself is registered at `5716f64`), and the predictions
-were recomputed (`predictions_corrected.csv`). Only E2 at μ = 0.5 changes: the artificial DIF
+were recomputed (`predictions_corrected.csv`). Only E2 at μ = 0.5 changes: the false DIF
 changes sign, so that the high-slope items are harder for the focal group and the low-slope items
 easier. No data set, rate or estimate changed. E2 is evaluated twice. As registered, it is not
-supported, because rule (b) fails for both tests. With the corrected predictions, a deviation, it
-is partly supported (Table 8). The registered verdict is not replaced. A dated note
+supported, because rule (b) fails for both tests. With the corrected signs in rule (b), a
+deviation, it is partly supported (Table 8 of the paper). The hypothesis itself names no direction.
+The registered verdict is not replaced. A dated note
 (`docs/protocols/p1_osf_note_2026-11-22.md`) was committed on 22 November, while the registration
 was pending, and its content was added to the registration as an OSF update (made 25 November,
 approved by 2 December; `docs/protocols/p1_osf_update_2026-11-25.md` and
-`docs/protocols/prereg_evidence.md`). Both verdicts are in the report's Table 8.
+`docs/protocols/prereg_evidence.md`). Both verdicts are in Section S4 of the supplement.
 
 **(b) E2 rule (a) applies the CML LRT's targets to MH.** Rule (a) requires the purified MH's Type I
 error for the six extreme-slope items to lie within ±.03 of the CML LRT's predictions and above
@@ -119,7 +122,7 @@ the clean items have δ = 0. Replications 1–100 of all 60 conditions were reru
 purification (`R/18_method11_aprime.R`). A guard compared every rerun replication with the
 earlier run: statistics, p-values and flags were identical in 6,000 of 6,000 replications, and the
 60,000 two-sided decisions match the laptop's (`results/power_extension/m11_aprime/guard_run.txt`).
-Method 11's aim 4 results (Table 7, Figure 4, `aim4_pooled.csv`) and its one-sided statistics
+Method 11's aim 4 results (Section 3.6 of the paper, `aim4_pooled.csv`) and its one-sided statistics
 come from this rerun alone. Six one-sided decisions changed; no two-sided decision changed.
 - *Platform.* The rerun ran in the cloud (the author's decision, 6 December), and its guard was
   against the cloud run's replications 1–100. Method 11's corrected estimates therefore come from
@@ -159,7 +162,7 @@ come from this rerun alone. Six one-sided decisions changed; no two-sided decisi
 **(g) E2 rules (c) and (d): implementation choices.** The protocol does not say which items rule
 (c) pools or at which μ rule (d) applies. The summary script (`dfc1f31`) pools the six extreme-slope
 items in rule (c), as in rule (a), and checks it at each size. It evaluates rule (d) at μ = 0.5,
-where artificial DIF exists; at μ = 0 every item's population Type I error is .050. Neither
+where false DIF exists; at μ = 0 every item's population Type I error is .050. Neither
 choice changes a verdict (`s3_checks.txt`). Pooled over all ten items, rule (c) also holds for both
 tests. At μ = 0, rule (d) would fail for both (CML .045 against .050; MH .044 against .047). That
 leaves both E2 verdicts as they are: neither test meets every rule in either evaluation, and
@@ -170,39 +173,22 @@ leaves both E2 verdicts as they are: neither test meets every rule in either eva
 disclosed in the OSF update (deviation (a)) and in this section, and the registered results are
 reported alongside every corrected one.
 
-## 3. Sources and their status
-
-Every source cited in the report and this supplement, with its status on 2026-12-10.
-*DOI checked*: the DOI resolves, in PubMed's record, to the cited authors, title, journal, volume
-and pages. No PDF was read in the session that wrote this table, so no source is marked as read in
-full. *[U]*: unverified in that session; the entry is as carried over from earlier versions and
-memory. The sources of the NSDUH 2023 application (among them SAMHSA, 2024, and Uebelacker et
-al., 2009) are listed with their status in P2.1's report.
-
-| Source | Cited for | Status |
-|---|---|---|
-| Albert & Chib (1993) | Gibbs sampling with data augmentation (method 13) | [U] |
-| Chalmers (2012) | `mirt` (method 11) | [U] |
-| DeMars (2010) | Type I error under impact with the rest score | [U] |
-| Finch (2005) | MIMIC-DIF | [U] |
-| Holland & Thayer (1988) | Mantel–Haenszel DIF; ETS delta scale | [U] |
-| Kopf, Zeileis & Strobl (2015) | anchor selection; anchortest | DOI checked (PMID 29795811) |
-| Morris, White & Crowther (2019) | ADEMP | DOI checked (PMID 30652356) |
-| R Core Team (2024, 2025) | R 4.3.3 and 4.5.1 | [U]; versions from the `sessionInfo()` files |
-| Rosseel (2012) | `lavaan` | [U] |
-| Siepe et al. (2024) | ADEMP-PreReg; reporting by finding; recommendation 6 | DOI checked (PMID 39541533); "recommendation 6" [U] |
-| Strobl, Kopf & Zeileis (2015) | Rasch tree | [U] |
-| Swaminathan & Rogers (1990) | logistic-regression DIF (method 12) | [U] |
-| Wang, Q. (2026), P0 | prior results | the author's report in this repository |
-| Wang, Diemer & Maier (2013) | BROCA (method 13) | [U] |
-| Wang, Shih & Yang (2009) | M-SP (method 4) | [U] |
-| Wickham (2016) | `ggplot2` | [U] |
-| Woods (2009) | MIMIC-DIF | [U] |
-| Woods, Oltmanns & Turkheimer (2009) | MIMIC-DIF identification | DOI checked (PMID 20442793) |
-| Zwick (1990) | MH and IRT definitions of DIF | [U] |
-
-*Note.* Software versions are from `results/power_extension/run_sessionInfo.txt` (R 4.3.3, lavaan
-0.6-17, psychotree 0.16-0, psychotools 0.7-3), `runs_mirt_sessionInfo.txt` (R 4.5.1, mirt 1.48),
-`m11_aprime/sessionInfo_diff.txt` (R 4.3.3, mirt 1.48) and
-`papers/p1/results/p1_figures_sessionInfo.txt` (ggplot2 3.4.4). PubMed records were looked up through the PubMed service on 2026-12-10;
-Crossref was not reachable from the session.
+**(i) Analyses added after the results were known.** Six analyses were not registered and were made
+after the results had been seen. They use the saved results only: no data set was simulated for them,
+and no registered rate, test decision or verdict changed. They are exploratory.
+1. *The corrected signs in rule (b) of E2:* deviation (a).
+2. *MH's own population values:* deviation (b).
+3. *DIF items that stay in the anchor (methods 5 and 6).* The final anchor was not saved. It was
+   inferred from `replications.rds` as the items that were not flagged at the end. This is not exact
+   in every replication, for example when the last pass flags no item after an earlier pass had
+   flagged some. False-positive rates were then compared by the number of DIF items left.
+4. *Estimates item by item.* The pooled estimates average over items, so errors with opposite signs
+   can cancel. The estimates of single items are in `aim4_items.csv`.
+5. *Area under the ROC curve (AUC), all 13 methods.* It compares the evidence for items with and
+   without DIF in the 42 conditions with DIF, from `replications.rds`, `replications_broca.rds` and
+   `replications_info.csv`. For method 10 it compares data sets with and without DIF. It is not the
+   registered AUC of method 13, which describes the item responses within each group
+   (`broca_diagnostics.csv`).
+6. *A second way of counting the untested item (method 9).* Anchortest leaves its first anchor item
+   untested, and the protocol did not say how to count it. `rates.csv` leaves it out. The added
+   analysis counts it as not flagged.

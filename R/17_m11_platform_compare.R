@@ -1,8 +1,8 @@
 ## =============================================================================
 ## 17_m11_platform_compare.R
 ## P1 Part I, method 11 (2PL IRT LRT, purified; mirt): laptop run vs cloud run, replications 1-100.
-## Written 2026-12-06 in the S1 reconciliation (review consensus, from_code/2026-12-06_p1-review-
-## consensus.md, sections 2.2 and 2.5). Reads stored rows only; fits nothing; base R.
+## Written 2026-12-06 in the S1 reconciliation, after an internal review.
+## Reads stored rows only; fits nothing; base R.
 ##
 ##   laptop (primary, decision 2): results/power_extension/replications.rds, method irt2pl_purified
 ##          (aded6fc; 100 replications per cell; R 4.5.1, mirt 1.48)
