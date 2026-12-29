@@ -38,6 +38,5 @@ references:
       - family-names: Wang
         given-names: Qiu
     year: 2026
-    version: 1.0.1
     doi: "10.5281/zenodo.24447164"
     notes: "The earlier study; source of results/power_study/rates.csv and of the frozen code in R/functions.R and R/power/"

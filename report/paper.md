@@ -631,7 +631,7 @@ Vaughn, B. K., & Wang, Q. (2010). DIF trees: Using classification trees to detec
 
 Wang, Q. (2026a). *A wider window, the same wall: Two decades of item-level DIF tests for binary items* [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/57m9y
 
-Wang, Q. (2026b). *A wider window, the same wall: Two decades of item-level DIF tests for binary items* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447164
+Wang, Q. (2026b). *A wider window, the same wall: Two decades of item-level DIF tests for binary items* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447164
 
 Wang, Q., Diemer, M. A., & Maier, K. S. (2013). Applying Bayesian modeling and receiver operating characteristic methodologies for test utility analysis. *Educational and Psychological Measurement, 73*(2), 275–292. https://doi.org/10.1177/0013164412455027
 

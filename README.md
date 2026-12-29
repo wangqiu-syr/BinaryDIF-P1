@@ -9,8 +9,8 @@
 An item shows *differential item functioning* (DIF) when people with the same ability, but from different groups, have different chances of endorsing it. This study compares 13 methods for finding DIF in scales of ten yes/no items, when one group is small and the groups may also differ in mean ability (*impact*).
 
 - **What is here:** the paper, its supplement, the R code and the stored results behind every table and figure.
-- **R code from the earlier study:** the data generation and most of the methods use the code of [dif-power-binary-items](https://github.com/wangqiu-syr/dif-power-binary-items) ([Wang, 2026b](https://doi.org/10.5281/zenodo.24447164)), copied unchanged: [`R/functions.R`](R/functions.R), [`R/power/pilot_methods.R`](R/power/pilot_methods.R) and [`R/power/study_methods.R`](R/power/study_methods.R). The report of that study is [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y).
-- **New R code in this study:** the added methods and the power calculations ([`R/power/`](R/power/)), the simulation ([`R/14_extension_run.R`](R/14_extension_run.R)), and the scripts for the tables and figures ([`R/paper/`](R/paper/)).
+- **R code from the earlier study:** three files are unchanged copies from [dif-power-binary-items](https://github.com/wangqiu-syr/dif-power-binary-items) ([Wang, 2026b](https://doi.org/10.5281/zenodo.24447164)): [`R/functions.R`](R/functions.R), [`R/power/pilot_methods.R`](R/power/pilot_methods.R) and [`R/power/study_methods.R`](R/power/study_methods.R). The data generation and methods 1 to 10 build on them. The report of that study is [Wang (2026a)](https://doi.org/10.31234/osf.io/57m9y).
+- **New R code in this study:** the data generation with unequal slopes and unequal groups, the DIF estimates for methods 1 to 10, the added methods 11 to 13 and the power calculations ([`R/power/`](R/power/)), the simulation ([`R/14_extension_run.R`](R/14_extension_run.R)), and the scripts for the tables and figures ([`R/paper/`](R/paper/)).
 
 ## Key findings
 
@@ -250,4 +250,4 @@ Wang, Q. (2026a). *A wider window, the same wall: Two decades of item-level DIF 
 items* [Preprint]. PsyArXiv. https://doi.org/10.31234/osf.io/57m9y
 
 Wang, Q. (2026b). *A wider window, the same wall: Two decades of item-level DIF tests for binary
-items* (Version 1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447164
+items* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24447164
