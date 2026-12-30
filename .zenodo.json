@@ -1,7 +1,7 @@
 {
   "title": "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales",
   "upload_type": "software",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "<p>Code and results of a simulation registered on OSF (https://osf.io/35nvh/). It compares 13 methods for detecting differential item functioning (DIF) in scales of ten binary items, in 60 conditions with groups that differ in size and in mean ability (impact).</p><p>With equal slopes and equal means, two unequal designs had the power of balanced groups of the harmonic-mean size, within the registered margins. When DIF favored one group, methods that searched for an anchor lost power and flagged more items without DIF. Impact combined with unequal slopes produced false DIF in tests that assume equal slopes, even with a known anchor. Under impact, three methods whose matching needs equal means had inflated Type I error.</p><p>The signs in registered rule 2b were corrected after the simulation was run, and the results with the registered and with the corrected signs are both reported. Code: MIT.</p>",
   "creators": [
     {
@@ -18,6 +18,12 @@
     "small samples"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.31234/4dhew",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
     {
       "identifier": "https://osf.io/35nvh/",
       "relation": "isDocumentedBy",

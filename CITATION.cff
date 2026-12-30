@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this paper or its code, please cite it as below."
 type: software
 title: "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales"
-version: 1.0.1
-date-released: 2026-12-29
+version: 1.0.2
+date-released: 2026-12-30
 doi: 10.5281/zenodo.25743229
 license: MIT
 repository-code: "https://github.com/wangqiu-syr/BinaryDIF-P1"
@@ -14,6 +14,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25743230
     description: "Zenodo archive of version 1.0.0"
+  - type: doi
+    value: 10.31234/4dhew
+    description: "The paper (PsyArXiv preprint)"
   - type: url
     value: "https://osf.io/35nvh/"
     description: "OSF registration of the simulation protocol and predictions (2026-11-21)"
@@ -39,6 +42,14 @@ authors:
     affiliation: Syracuse University
     orcid: "https://orcid.org/0000-0003-1635-8050"
 references:
+  - type: generic
+    title: "When Groups Differ in Size and Ability: A Registered Simulation of 13 Methods for Detecting DIF in Short Binary Scales"
+    authors:
+      - family-names: Wang
+        given-names: Qiu
+    year: 2026
+    doi: "10.31234/4dhew"
+    notes: "The paper that this code belongs to (PsyArXiv preprint)"
   - type: software
     title: "A wider window, the same wall: Two decades of item-level DIF tests for binary items"
     authors:
